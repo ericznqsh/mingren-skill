@@ -1,0 +1,159 @@
+{
+  "checked_on": "2026-11-28",
+  "language": "zh-CN",
+  "people": [
+    {
+      "person": "Vida",
+      "account": "@Vida_BWE",
+      "skills": [
+        {
+          "name": "vida-perspective",
+          "file": "https://github.com/superpilot69/vida-open-archive/blob/8b39b16f5db7fd1a253f9337362f3dcb9b864025/skills/vida-perspective/SKILL.md",
+          "basis": "维护者标注使用 564 条知乎归档。技能与代码使用 MIT 许可，文章与图片另有版权说明。",
+          "notice": "https://github.com/superpilot69/vida-open-archive/blob/8b39b16f5db7fd1a253f9337362f3dcb9b864025/CONTENT_NOTICE.md"
+        }
+      ],
+      "corpus_note": "知乎条目按仓库副本核对，X 无人机帖按频道留存的嵌入预览核对。「投机之路」的旧 Telegram 用户名当前显示「占位防抢注」。同帖镜像属于同一条证据。",
+      "channel_status": "https://t.me/s/journey_of_someone",
+      "sources": [
+        {
+          "date": "2022-08-22",
+          "topic": "轻资产创业",
+          "summary": "从难以匹配的买卖双方入手，借助已有供应商试单，把早期失败的资金成本控制在可反复尝试的范围内。",
+          "original": "https://www.zhihu.com/answer/2638590017",
+          "archive": "https://github.com/superpilot69/vida-open-archive/blob/8b39b16f5db7fd1a253f9337362f3dcb9b864025/archive/vida_articles_extract/extracted.md#第-2-页"
+        },
+        {
+          "date": "2025-10-10",
+          "topic": "Aster 机会成本",
+          "summary": "作者自述账面获利，仍认为投入时间、套保风险和错过的机会会改变收益评价。",
+          "telegram_history": "https://t.me/s/journey_of_someone?before=110",
+          "archive": "https://vida.ceda.is/posts/88"
+        },
+        {
+          "date": "2025-10-14",
+          "topic": "Aster 复盘更新",
+          "summary": "分配规则再次调整后，他更新了自述的结果，重新评价这次投入。可与 10 月 10 日的记录对读。",
+          "telegram_history": "https://t.me/s/journey_of_someone?before=110",
+          "archive": "https://vida.ceda.is/posts/106"
+        },
+        {
+          "date": "2026-01-02",
+          "topic": "无人机演出与渠道",
+          "summary": "X 留存预览点出地区许可和推广。频道展开为借用现有演出团队，再把服务组合给特定客群，先验证能否找到客户。",
+          "original": "https://x.com/Vida_BWE/status/2007053206380236998",
+          "archive": "https://vida.ceda.is/posts/147"
+        },
+        {
+          "date": "2026-06-10",
+          "topic": "事前亏损预算",
+          "summary": "作者记录了某笔交易原先的持有期、可接受的亏损以及这笔交易的投机性质。",
+          "archive": "https://vida.ceda.is/posts/240"
+        },
+        {
+          "date": "2026-06-16",
+          "topic": "退出与估值分开判断",
+          "summary": "他自述在价格急升、流动性较薄时平仓。估值观点仍然相同，变化的是继续持仓所承担的风险。",
+          "archive": "https://vida.ceda.is/posts/241"
+        },
+        {
+          "date": "2026-07-31",
+          "topic": "历史优势的有效期",
+          "summary": "作者把早期表现归因于当时的信息与速度优势，并讲到在优势减弱、进入陌生市场后会降低试错投入。",
+          "archive": "https://vida.ceda.is/posts/254"
+        }
+      ]
+    },
+    {
+      "person": "孙宇晨",
+      "skills": [
+        {
+          "name": "sun-yuchen-perspective",
+          "file": "https://github.com/alchaincyf/sun-yuchen-perspective/blob/b7233f4bc0ed9721b70491a7bfeaef3800914ff6/SKILL.md",
+          "basis": "侧重事件营销、传播和公关。仓库中的角色扮演对话属于作者演示。"
+        },
+        {
+          "name": "justin-sun-perspective",
+          "file": "https://github.com/0xquqi/sun-skill/blob/f34609682095665e37d283bd6fdf6e0c2fceb492/SKILL.md",
+          "basis": "综合推文、访谈和著作。作者将第三方报道也纳入蒸馏。身份信息有时效问题，例如角色稿仍以现在时描述格林纳达驻 WTO 大使一职。"
+        }
+      ],
+      "sources": [
+        {
+          "date": "2019-06-05",
+          "topic": "巴菲特慈善午餐",
+          "summary": "孙宇晨在饭前访谈中解释了建立沟通渠道的目标，并谈到计划用手机演示代币收发。这里记录的是采访当时的意图。",
+          "original": "https://www.jiemian.com/article/3190285.html"
+        },
+        {
+          "date": "2024-05-29",
+          "topic": "用失败案例判断业务边界",
+          "summary": "花总《开腔》邀请本人讲乐视、企业扩张和聚焦。05:04 讨论如何研究失败，07:42 接着谈从乐视学到的教训。",
+          "original": "https://www.xiaoyuzhoufm.com/episode/6655c3a16d82f000580a4e04"
+        },
+        {
+          "date": "2024-11-29",
+          "topic": "传播与概念艺术的价值",
+          "summary": "孙宇晨在香港现场对谈中，解释他如何理解《喜剧演员》这件作品的实体可替换性，以及网络传播对作品价值的影响。",
+          "original": "https://www.theartnewspaper.com/2024/11/29/justin-sun-discusses-the-future-of-digital-art-and-his-newly-acquired-banana-work-at-hong-kong-event"
+        },
+        {
+          "date": "2025-08-27",
+          "topic": "名誉与公开质疑",
+          "summary": "《晚点在场》的本人访谈。00:50 起谈钱与名誉，37:50 起谈离开中国的经历。适合对照主持人怎样追问和本人怎样作答。",
+          "original": "https://www.xiaoyuzhoufm.com/episode/68ad8fbc42cc2798e78224a6"
+        }
+      ]
+    },
+    {
+      "person": "憨巴龙王",
+      "account": "@dotyyds1234",
+      "skills": [
+        {
+          "name": "憨巴龙王 (Persona Skill)",
+          "file": "https://github.com/zhulin025/dotyyds1234-skill/blob/cab8a24810e8b3f69dcd1c05b838e280dd89f9d5/憨巴龙王.skill",
+          "basis": "带 YAML 文件头的 UTF-8 提示词，可直接阅读。上游单文件使用 .skill 后缀。"
+        }
+      ],
+      "corpus_note": "按固定版本 Markdown 的帖子标题计 813 条，其中 805 条署名 @dotyyds1234，8 条为其他作者。这个数量只针对 Markdown。同一条目的 X 原址和归档行号可以互查，下列摘要按归档正文核对。",
+      "archive": "https://github.com/zhulin025/dotyyds1234-skill/blob/cab8a24810e8b3f69dcd1c05b838e280dd89f9d5/憨巴龙王推特存档_dotyyds1234_202312_202605.md",
+      "sources": [
+        {
+          "date": "2024-07-04",
+          "topic": "退出权",
+          "summary": "回顾 RATS 锁仓期间行情一度上涨却不能卖出的经历，区分价格判断和可实现的收益。",
+          "original": "https://x.com/dotyyds1234/status/1808709458081833119",
+          "archive": "https://github.com/zhulin025/dotyyds1234-skill/blob/cab8a24810e8b3f69dcd1c05b838e280dd89f9d5/憨巴龙王推特存档_dotyyds1234_202312_202605.md#L8710-L8715"
+        },
+        {
+          "date": "2025-02-12",
+          "topic": "识别负溢价成因",
+          "summary": "现货被拉高和合约被抛售都能制造负溢价。先区分哪一边发生变化，才能解释这个价差。",
+          "original": "https://x.com/dotyyds1234/status/1889502327658406314",
+          "archive": "https://github.com/zhulin025/dotyyds1234-skill/blob/cab8a24810e8b3f69dcd1c05b838e280dd89f9d5/憨巴龙王推特存档_dotyyds1234_202312_202605.md#L5085-L5090"
+        },
+        {
+          "date": "2025-06-11",
+          "topic": "消息驱动交易的训练",
+          "summary": "建议为历史消息及对应行情建册，反复复盘，训练看到新消息时的判断。",
+          "original": "https://x.com/dotyyds1234/status/1932592853026550259",
+          "archive": "https://github.com/zhulin025/dotyyds1234-skill/blob/cab8a24810e8b3f69dcd1c05b838e280dd89f9d5/憨巴龙王推特存档_dotyyds1234_202312_202605.md#L3863-L3870"
+        },
+        {
+          "date": "2026-02-28",
+          "topic": "如何评价一笔下注",
+          "summary": "作者用当时能动用的资金、流动性和机会容量来评价执行质量。一次绝对盈利更大的操作也可能做得更差。",
+          "original": "https://x.com/dotyyds1234/status/2027614912152047756",
+          "archive": "https://github.com/zhulin025/dotyyds1234-skill/blob/cab8a24810e8b3f69dcd1c05b838e280dd89f9d5/憨巴龙王推特存档_dotyyds1234_202312_202605.md#L593-L602"
+        },
+        {
+          "date": "2026-04-02",
+          "topic": "负资金费率与基差尾部风险",
+          "summary": "作者自述已写过程序，后来放弃借小币再用合约收负费率，因为极端行情下现货与合约价差会大幅扩大。",
+          "original": "https://x.com/dotyyds1234/status/2039607786515144872",
+          "archive": "https://github.com/zhulin025/dotyyds1234-skill/blob/cab8a24810e8b3f69dcd1c05b838e280dd89f9d5/憨巴龙王推特存档_dotyyds1234_202312_202605.md#L350-L355"
+        }
+      ]
+    }
+  ]
+}
