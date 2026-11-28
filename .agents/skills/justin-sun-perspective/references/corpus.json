@@ -1,0 +1,304 @@
+{
+  "person": "孙宇晨（Justin Sun）",
+  "coverage": {
+    "checked_on": "2026-11-28",
+    "scope": "按主题选择的中英文公开材料，覆盖 2017 年至 2026 年。S01–S04 保留原清单的四份材料。S10、S15、S19 的其他作者或产品资料仅用于结果核验。",
+    "date_convention": "取发表日期，有明确说明时取事件日或更新日。时区依发布方，晚点一条换算成 UTC+8。",
+    "attribution": "original 为发言方、采访方或产品维护方公开的材料；archive 为保留原文的转载；embedded 为外部页面引述或嵌入；show-notes 只据节目方介绍和章节核对。出处可核对不等于其中自述得到了独立证明。"
+  },
+  "records": [
+    {
+      "id": "S01",
+      "date": "2019-06-05",
+      "platform": "界面新闻",
+      "topic": "巴菲特午餐的目标与产品演示",
+      "summary": "拍下慈善午餐后，孙宇晨说希望与传统投资人建立可以延续的沟通渠道。他设想让巴菲特体验钱包收发，也说不指望一顿饭能说服他。这是饭前意图，不能由此声称对方持币或认可项目。",
+      "source_url": "https://www.jiemian.com/article/3190285.html",
+      "evidence_url": "https://www.jiemian.com/article/3190285.html",
+      "verification": "original",
+      "voice": "孙宇晨，记者直接问答",
+      "locator": "找“你会让巴菲特买你的币吗”和“你最想从这次午餐中收获什么”两问。"
+    },
+    {
+      "id": "S02",
+      "date": "2024-05-29",
+      "platform": "《开腔》／小宇宙",
+      "topic": "从乐视研究业务扩张的边界",
+      "summary": "谈贾跃亭时，节目先列出研究别人如何失败，再谈业务生态与聚焦，接着谈孙理解的赢家通吃。可据此建立一份“哪些环节能够集中投入”的比较，不能把市场一定只剩一家当成访谈证明的规律。",
+      "source_url": "https://www.xiaoyuzhoufm.com/episode/6655c3a16d82f000580a4e04",
+      "evidence_url": "https://www.xiaoyuzhoufm.com/episode/6655c3a16d82f000580a4e04",
+      "verification": "show-notes",
+      "voice": "花总对谈孙宇晨，按节目方章节说明摘要",
+      "locator": "05:04 研究失败；07:42 乐视与聚焦；10:28 对竞争的看法。"
+    },
+    {
+      "id": "S03",
+      "date": "2024-11-29",
+      "platform": "The Art Newspaper／K11 Salon",
+      "topic": "《喜剧演员》的实物与传播价值",
+      "summary": "孙宇晨向总编 Louis Jebb 回忆，竞买前先问拿到的究竟是香蕉还是胶带，后来把互联网受众的持续关注视为作品价值的重要来源。他也提到数字持有可减少运输和保险负担。这只说明本人如何为这件作品估值。",
+      "source_url": "https://www.theartnewspaper.com/2024/11/29/justin-sun-discusses-the-future-of-digital-art-and-his-newly-acquired-banana-work-at-hong-kong-event",
+      "evidence_url": "https://www.theartnewspaper.com/2024/11/29/justin-sun-discusses-the-future-of-digital-art-and-his-newly-acquired-banana-work-at-hong-kong-event",
+      "verification": "original",
+      "voice": "孙宇晨，活动主谈人的所属媒体现场报道并引其原话",
+      "locator": "见谈及 Comedian 和社交媒体传播的段落。"
+    },
+    {
+      "id": "S04",
+      "date": "2025-08-27",
+      "platform": "《晚点在场》／小宇宙",
+      "topic": "面对质疑时谈钱与名誉",
+      "summary": "访谈章节把个人价值取舍、2017 年离开中国的经历及其后遭遇的诉讼分开。适合用来定位记者问题与受访人如何回应。章节名不能拿来裁定争议，也不能写成他的逐字引语。",
+      "source_url": "https://www.xiaoyuzhoufm.com/episode/68ad8fbc42cc2798e78224a6",
+      "evidence_url": "https://www.xiaoyuzhoufm.com/episode/68ad8fbc42cc2798e78224a6",
+      "verification": "show-notes",
+      "voice": "陈晶对谈孙宇晨，按节目方章节说明摘要",
+      "locator": "00:50 钱与名誉；37:50 离开中国；57:37 诉讼。日期按 UTC+8。"
+    },
+    {
+      "id": "S05",
+      "date": "2017-01-15",
+      "platform": "新榜大会／主办方文字实录",
+      "topic": "一个创作者从平台获得什么，又能带走什么",
+      "summary": "孙宇晨观察到同一平台内部的流量会被作者、品牌和社群进一步分配。他用“得到”的编辑品控举例，提出平台筛选内容与创作者自行选用工具之间的取舍，并设想让作者组合所需的功能。",
+      "source_url": "https://newrank.cn/article/detail/3221",
+      "evidence_url": "https://newrank.cn/article/detail/3221",
+      "verification": "original",
+      "voice": "孙宇晨，新榜整理现场演讲",
+      "locator": "见“个人和平台的关系”与“封闭和开源的关系”段落。"
+    },
+    {
+      "id": "S06",
+      "date": "2018-05-03",
+      "platform": "区块律动 BlockBeats／界面财经号",
+      "topic": "重估以太坊社区，也曾误判技术路线",
+      "summary": "回顾在 Ripple 工作的经历时，他说自己曾看低以太坊的社区路线，竞争者的增长促使他反省从机构切入的判断。在同一次采访中，他又预判以太坊转向权益证明可能做不到。这是两项可分别检验的判断。",
+      "source_url": "https://www.jiemian.com/article/2108206.html",
+      "evidence_url": "https://m.jiemian.com/article/2108206.html",
+      "verification": "original",
+      "voice": "孙宇晨，采访方署名发表",
+      "locator": "找 Ripple 社区、2016 年后半场，以及 PoW 和 PoS 两段。",
+      "related": [
+        "S15"
+      ]
+    },
+    {
+      "id": "S07",
+      "date": "2018-07-24",
+      "platform": "TRON 官方 Medium／致社群信",
+      "topic": "并购 BitTorrent 看重的资源",
+      "summary": "在宣布收购的署名信中，他把现有点对点协议、用户群、技术人才以及美国团队整合并列为资源，并以开放互联网概括交易逻辑。文中用户与流量规模来自收购方的说法。",
+      "source_url": "https://medium.com/tron-foundation/letter-to-the-community-bittorrent-acquisition-ae325875e6b9",
+      "evidence_url": "https://medium.com/tron-foundation/letter-to-the-community-bittorrent-acquisition-ae325875e6b9",
+      "verification": "original",
+      "voice": "孙宇晨署名，TRON 刊发",
+      "locator": "找业务合并、团队和协议的段落；文末署名 Justin Sun。",
+      "related": [
+        "S08",
+        "S11"
+      ]
+    },
+    {
+      "id": "S08",
+      "date": "2018-08-15",
+      "platform": "TRON 官方 Medium／致员工信",
+      "topic": "同一笔收购，内部解释有何变化",
+      "summary": "在两地团队首次全员会后的信里，他提到用户规模与商业机会，但将双方对开放互联网的共同认识列为主要理由。这提供了内部沟通的样本，不足以证明交易的私人动机或整合效果。",
+      "source_url": "https://medium.com/tron-foundation/post-bittorrent-acquisition-letter-from-justin-sun-to-tron-employees-19afa72e2e87",
+      "evidence_url": "https://medium.com/tron-foundation/post-bittorrent-acquisition-letter-from-justin-sun-to-tron-employees-19afa72e2e87",
+      "verification": "original",
+      "voice": "孙宇晨致员工的信，由 TRON 刊发",
+      "locator": "发布日期为 8 月 15 日；文中标明全员会为 8 月 6 日。",
+      "related": [
+        "S07"
+      ]
+    },
+    {
+      "id": "S09",
+      "date": "2019-07-25",
+      "platform": "微博／经济观察网保留全文",
+      "topic": "午餐事件的公开反思",
+      "summary": "在致歉信中，他把前期宣传描述为超过了原本的慈善与推广目的，承认造成预料之外的公众影响，并表示会减少受访、回到技术研发。这是他公开修正的表述，不能据此验证后续履行。",
+      "source_url": null,
+      "evidence_url": "https://m.eeo.com.cn/2019/0725/362049.shtml",
+      "verification": "archive",
+      "voice": "孙宇晨署名微博信，原帖地址未核实，媒体附全文",
+      "locator": "只读“下附孙宇晨致歉信全文”后的落款文章。",
+      "related": [
+        "S01",
+        "S10"
+      ]
+    },
+    {
+      "id": "S10",
+      "date": "2020-02-24",
+      "platform": "CNBC 采访／The Block 引述",
+      "topic": "另一席当事人如何评价午餐",
+      "summary": "巴菲特在 CNBC 采访中说双方友好交换想法，对比特币的立场各自维持原样。可据此给“见面意味着对方背书”的推断划界。这条只代表巴菲特的会后陈述。",
+      "source_url": "https://www.youtube.com/watch?v=d6yqrwOZVjY",
+      "evidence_url": "https://www.theblock.co/news/markets/2020-02-25-warren-buffett-says-he-will-never-own-any-cryptocurrency-56806",
+      "verification": "embedded",
+      "voice": "巴菲特，本人观点的外部对照，并非孙宇晨语料",
+      "locator": "The Block 2 月 25 日报道引述前一天 CNBC 采访中对晚餐的描述。",
+      "related": [
+        "S01",
+        "S09"
+      ]
+    },
+    {
+      "id": "S11",
+      "date": "2020-07-30",
+      "platform": "BitTorrent 官方 Medium／WazirX 英文 AMA",
+      "topic": "如何把代币的用途落到用户动作",
+      "summary": "对持有 BTT 能做什么的提问，他从 BitTorrent Speed、BTFS 的存储激励讲到 DLive 观众打赏。将这些答复还原为使用者、付费动作与服务，有助于检验收购后的产品说法。该问答没有独立验证活跃量或回报。",
+      "source_url": "https://medium.com/@BitTorrent/justin-suns-ama-with-wazirx-everything-you-need-to-know-about-bittorrent-86da69a07afe",
+      "evidence_url": "https://medium.com/@BitTorrent/justin-suns-ama-with-wazirx-everything-you-need-to-know-about-bittorrent-86da69a07afe",
+      "verification": "original",
+      "voice": "孙宇晨，BitTorrent 发表的英文问答",
+      "locator": "问题 1 和 2。",
+      "related": [
+        "S07",
+        "S08"
+      ]
+    },
+    {
+      "id": "S12",
+      "date": "2021-09-03",
+      "platform": "TRON DAO 官方 Medium／公开信",
+      "topic": "结算层与跨链方案的分工",
+      "summary": "他主张底层承担低费率、低延迟的结算，把扩展与跨链互操作放在 BitTorrent Chain。可以用来追问用户在哪两条网络之间移动资产、需要节省什么成本。信中的发布日期预期和交易规模各有各的证据要求。",
+      "source_url": "https://trondao.medium.com/justin-suns-open-letter-to-the-community-on-tron-s-new-vision-and-the-launch-of-bittorrent-chain-34119e3ab596",
+      "evidence_url": "https://trondao.medium.com/justin-suns-open-letter-to-the-community-on-tron-s-new-vision-and-the-launch-of-bittorrent-chain-34119e3ab596",
+      "verification": "original",
+      "voice": "孙宇晨致社群公开信",
+      "locator": "找 Layer 1、Layer 2 与各链兼容的段落。"
+    },
+    {
+      "id": "S13",
+      "date": "2021-12-17",
+      "platform": "TRON DAO 官方 Medium／署名公开信",
+      "topic": "怎样给“去中心化”这项主张提出可检验条件",
+      "summary": "他以基金会原有三个节点退出超级代表行列来说明治理交接，并称网络由社群代表运营。由此可追问投票权、控制关系与后续变更权限；原信本身只能支持发起人的自述。",
+      "source_url": "https://trondao.medium.com/justin-suns-open-letter-to-the-community-on-tron-s-decentralization-and-his-personal-journey-853990c3d978",
+      "evidence_url": "https://trondao.medium.com/justin-suns-open-letter-to-the-community-on-tron-s-decentralization-and-his-personal-journey-853990c3d978",
+      "verification": "original",
+      "voice": "孙宇晨署名，TRON DAO 刊发",
+      "locator": "开头谈三个节点退出以及 27 名超级代表。"
+    },
+    {
+      "id": "S14",
+      "date": "2022-04-21",
+      "platform": "TRON DAO 官方 Medium／署名公开信",
+      "topic": "储备机制的计划与资产到位有何差别",
+      "summary": "他用市场危机和流动性短缺解释建立储备的动机，提出分期募集储备资产并将流动性支持组织化。数字与期限在此是筹资目标；实际到资、资产可动用程度与压力时履约需要其他记录。",
+      "source_url": "https://trondao.medium.com/an-open-letter-to-our-community-on-establishing-the-tron-dao-reserve-3eda495f07c2",
+      "evidence_url": "https://trondao.medium.com/an-open-letter-to-our-community-on-establishing-the-tron-dao-reserve-3eda495f07c2",
+      "verification": "original",
+      "voice": "孙宇晨署名，TRON DAO 刊发",
+      "locator": "找末尾关于 early-stage reserves 与六至十二个月的计划。"
+    },
+    {
+      "id": "S15",
+      "date": "2022-09-15",
+      "platform": "ethereum.org／协议升级记录",
+      "topic": "校正对竞争对手的预测",
+      "summary": "以太坊项目记载主网于该日完成合并，结束工作量证明，转为权益证明。这直接给 S06 中关于该转换可能做不到的判断提供了后来结果，不说明其他竞争判断一起失效。",
+      "source_url": "https://ethereum.org/roadmap/merge/",
+      "evidence_url": "https://ethereum.org/roadmap/merge/",
+      "verification": "original",
+      "voice": "以太坊项目，核验技术事件的外部材料",
+      "locator": "The Merge was executed 段。日期为升级事件日。",
+      "related": [
+        "S06"
+      ]
+    },
+    {
+      "id": "S16",
+      "date": "2024-03-07",
+      "platform": "Bankless／英文访谈及节目方文字稿",
+      "topic": "比较不同市场采用稳定币的理由",
+      "summary": "孙宇晨将已有银行账户、卡与支票的用户与较难接入传统金融服务的用户作比较，并以自己早年难以取得信用卡为例，解释为何他看好部分地区的链上支付。账户覆盖率与链上地址的用途仍要独立验证。",
+      "source_url": "https://www.bankless.com/early-access-justin-sun",
+      "evidence_url": "https://www.bankless.com/early-access-justin-sun",
+      "verification": "original",
+      "voice": "孙宇晨；主持人另行列举的地址数量不归为孙的统计",
+      "locator": "29:01–31:07 为官网文字稿时间；日期用节目的官网首发日期。",
+      "corroboration_url": "https://www.youtube.com/watch?v=sQmC8ffh8C4",
+      "corroboration_locator": "Bankless 官方 YouTube 频道 3 月 11 日发布的视频版，同一场访谈。两个版本不重复计数，定位上述段落以官网时间轴为准。"
+    },
+    {
+      "id": "S17",
+      "date": "2024-07-06",
+      "platform": "X @justinsuntron／DL News 引述",
+      "topic": "稳定币代付手续费的路线图",
+      "summary": "他预告转账费用可以用稳定币支付，先上 TRON，然后再扩其他兼容网络，并给出第四季度的预期。可以由此确认他试图移除事先准备另一种代币的步骤。费率、如期交付和多链支持需分别核验。",
+      "source_url": "https://x.com/justinsuntron/status/1809579898136326509",
+      "evidence_url": "https://www.dlnews.com/articles/defi/justin-sun-says-gas-free-transfers-of-stablecoins-coming-to-tron-this-year/",
+      "verification": "embedded",
+      "voice": "孙宇晨 X 帖；X 网页访问受限，两家媒体指向同帖",
+      "locator": "DL News 链接与摘录，The Block 另一稿核对帖号及预计时间。",
+      "corroboration_url": "https://www.theblock.co/news/business/2024-07-06-justin-sun-teases-gasless-stablecoin-coming-to-tron-by-end-of-year-with-ethereum-evm-chains-to-follow-303827",
+      "related": [
+        "S18",
+        "S19"
+      ]
+    },
+    {
+      "id": "S18",
+      "date": "2025-03-21",
+      "platform": "X @justinsuntron／Altcoin Buzz 嵌入",
+      "topic": "TRON 上线月份、钱包公告与本人试用",
+      "summary": "TRON 官方里程碑将 GasFree 在 TRON 上线记为 2025 年 3 月，晚于 S17 预期的 2024 年第四季。3 月 20 日波场 TRON 署名的公告已说明 TronLink 支持该钱包；21 日孙宇晨发帖称自己试过用 USDT 支付手续费的功能。公告和试用帖的日期各自可核，首发日仍只确定到月。其他网络需要另查。",
+      "source_url": "https://x.com/justinsuntron/status/1903137954735984775",
+      "evidence_url": "https://www.altcoinbuzz.io/tron-gas-fees-payable-in-usdt",
+      "verification": "embedded",
+      "voice": "孙宇晨 X 原帖可见部分，页面另嵌 TRON DAO 转述，同一试用只计一次",
+      "locator": "找到 @justinsuntron、5:33 PM · Mar 21, 2025 的嵌入条目。",
+      "corroboration_url": "https://tron.network/about/",
+      "corroboration_locator": "官网 2025 年里程碑，第 10 项 March 2025 的 GasFree 记录。此项只给月份。",
+      "launch_month": "2025-03",
+      "announcement_url": "https://foresightnews.pro/article/detail/80674",
+      "announcement_date": "2025-03-20",
+      "announcement_note": "波场 TRON 在 Foresight News 的署名公告称钱包已上线，列出当时支持的 TronLink App 与浏览器扩展版本。",
+      "related": [
+        "S17",
+        "S19"
+      ]
+    },
+    {
+      "id": "S19",
+      "date": "2026-11-17",
+      "platform": "TronLink 官方帮助中心／产品文档",
+      "topic": "GasFree 的实际收费步骤",
+      "summary": "钱包指南说明首次许可转账会展示激活费和交易费，后续仍有服务处理交易产生的费用，以转出资产支付。可据此检验免持原生代币的具体体验，报价要看钱包当次显示。",
+      "source_url": "https://support.tronlink.org/hc/en-us/articles/38903684778393-GasFree-User-Guide",
+      "evidence_url": "https://support.tronlink.org/hc/en-us/articles/38903684778393-GasFree-User-Guide",
+      "verification": "original",
+      "voice": "TronLink 技术支持，产品操作核验，非孙宇晨言论",
+      "locator": "指南第 3、4 节；日期是页面更新日。",
+      "corroboration_url": "https://docs.gasfree.io/",
+      "corroboration_locator": "GasFree 开发文档开头解释服务提供方提交授权并垫付链上开销，随后区分首次激活费和转账费。可用来核查承担手续费的主体。",
+      "related": [
+        "S17",
+        "S18"
+      ]
+    },
+    {
+      "id": "S20",
+      "date": "2020-09-29",
+      "platform": "BitTorrent 官方 Medium／署名公开信",
+      "topic": "回应争议时如何界定开发团队与协议用户的责任",
+      "summary": "孙宇晨表示团队能开发功能、提出协议更新，同时主张其无法决定其他人部署什么应用、传输什么数据。他也反驳了前员工的说法，并称争议当时处在仲裁阶段。这能用来分析他如何界定团队责任，但对实际控制权或争议结果都需要另外取证。",
+      "source_url": "https://medium.com/@BitTorrent/an-open-letter-to-anyone-who-cares-to-read-d068ee5a3ce3",
+      "evidence_url": "https://medium.com/@BitTorrent/an-open-letter-to-anyone-who-cares-to-read-d068ee5a3ce3",
+      "verification": "original",
+      "voice": "孙宇晨署名，由 BitTorrent 发布，属于当事人陈述。",
+      "locator": "末段区分团队开发、提案和他人使用协议；文末署名 Justin Sun。",
+      "provenance": "由本机 Antigravity 发现，已复核发行方原发正文及署名。",
+      "related": [
+        "S13",
+        "S09"
+      ]
+    }
+  ]
+}

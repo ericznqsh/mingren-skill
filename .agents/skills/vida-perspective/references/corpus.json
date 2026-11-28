@@ -1,0 +1,267 @@
+{
+  "person": "Vida（@Vida_BWE）",
+  "coverage": {
+    "checked_on": "2026-11-28",
+    "scope": "按主题核读 2022–2026 年公开表达。V01–V07 对应旧清单七条。V08、V05–V07 亦由本机 Antigravity 读过同一镜像，此次复读不增加独立来源数。",
+    "attribution": "第三方保存本人文字标 archive，嵌入的署名卡片标 embedded。两者证明有这种公开表述，无法独立审计收益、财富排名或平台责任。",
+    "telegram_status": "旧用户名 @journey_of_someone 打开为占位频道。V02、V03 已从带正文旧分页核出历史永久链接，其余仅保存确有正文的逐帖镜像。",
+    "telegram_status_url": "https://t.me/s/journey_of_someone",
+    "dates": "知乎使用归档创建日期，X 使用首帖 UTC 日期，Telegram 沿用镜像页展示日期。"
+  },
+  "records": [
+    {
+      "id": "V01",
+      "date": "2022-08-22",
+      "platform": "知乎",
+      "topic": "先撮合需求再投入",
+      "summary": "他把购买时寻找供应商的不便，当成寻找新生意的线索。先借现成供应商做小规模匹配，给多次失败留下资金。",
+      "source_url": "https://www.zhihu.com/answer/2638590017",
+      "evidence_url": "https://github.com/superpilot69/vida-open-archive/blob/8b39b16f5db7fd1a253f9337362f3dcb9b864025/archive/vida_articles_extract/extracted.md#L16",
+      "verification": "archive",
+      "evidence_note": "按固定版本知乎合集的条目标头、创建日期及随后的回答正文核对。"
+    },
+    {
+      "id": "V02",
+      "date": "2025-10-10",
+      "platform": "Telegram",
+      "topic": "项目账面赚钱后的机会成本",
+      "summary": "他自述 Aster 项目账面有盈利，但耗费大量时间并承担套保风险。在当时的市场中，这些投入也可以用于其他机会。",
+      "source_url": "https://t.me/journey_of_someone/88",
+      "evidence_url": "https://vida.ceda.is/posts/88",
+      "verification": "archive",
+      "evidence_note": "已读「投机之路」该条公开镜像；频道旧用户名现为占位。",
+      "historical_page": "https://t.me/s/journey_of_someone?before=110",
+      "related": [
+        "V03"
+      ]
+    },
+    {
+      "id": "V03",
+      "date": "2025-10-14",
+      "platform": "Telegram",
+      "topic": "分配规则改变后修订复盘",
+      "summary": "他写道 Aster 调整分配后上调了自己的最终盈利估计。这个数字来自事后自述；复盘规则变化时须保留四天前的资料版本。",
+      "source_url": "https://t.me/journey_of_someone/106",
+      "evidence_url": "https://vida.ceda.is/posts/106",
+      "verification": "archive",
+      "evidence_note": "已读「投机之路」该条公开镜像；频道旧用户名现为占位。",
+      "historical_page": "https://t.me/s/journey_of_someone?before=110",
+      "related": [
+        "V02"
+      ]
+    },
+    {
+      "id": "V04",
+      "date": "2026-01-02",
+      "platform": "X",
+      "topic": "无人机演出的地区许可与获客",
+      "summary": "X 预览中他指出地区许可和推广决定这类演出的落地。频道同日另行展开设想，打算借成熟演出团队测试婚庆等细分需求；这段展开是频道正文。",
+      "source_url": "https://x.com/Vida_BWE/status/2007053206380236998",
+      "evidence_url": "https://vida.ceda.is/posts/147",
+      "verification": "embedded",
+      "evidence_note": "对照频道中保留作者和原帖链接的 X 嵌入预览；直连未取得正文。"
+    },
+    {
+      "id": "V05",
+      "date": "2026-06-10",
+      "platform": "Telegram",
+      "topic": "做空前先记录亏损预算",
+      "summary": "他给一次主观做空设定了大致持有期和可承受损失，也明说自己在投机。这些是下判断时公开写下的条件。",
+      "source_url": null,
+      "evidence_url": "https://vida.ceda.is/posts/240",
+      "verification": "archive",
+      "evidence_note": "已读「投机之路」该条公开镜像；频道旧用户名现为占位。",
+      "related": [
+        "V06",
+        "V13"
+      ]
+    },
+    {
+      "id": "V06",
+      "date": "2026-06-16",
+      "platform": "Telegram",
+      "topic": "估值没改，持仓条件先失效",
+      "summary": "标的快速跳涨使他重新评估市场深度和挤空风险。按其自述，他在原亏损预算内退出，仍保留以后在不同流动性窗口再研究的可能。",
+      "source_url": null,
+      "evidence_url": "https://vida.ceda.is/posts/241",
+      "verification": "archive",
+      "evidence_note": "已读「投机之路」该条公开镜像；频道旧用户名现为占位。",
+      "related": [
+        "V05",
+        "V13"
+      ]
+    },
+    {
+      "id": "V07",
+      "date": "2026-07-31",
+      "platform": "Telegram",
+      "topic": "市场成熟后重估擅长的游戏",
+      "summary": "他将自己早期的大部分收益归因于信息和低延迟优势，认为环境成熟后此类机会已收缩。进入缺乏个人优势的领域时，他宁可缩小试错投入。",
+      "source_url": null,
+      "evidence_url": "https://vida.ceda.is/posts/254",
+      "verification": "archive",
+      "evidence_note": "已读「投机之路」该条公开镜像；频道旧用户名现为占位。",
+      "related": [
+        "V16"
+      ]
+    },
+    {
+      "id": "V08",
+      "date": "2026-06-05",
+      "platform": "Telegram",
+      "topic": "把等待写成可观察的条件",
+      "summary": "面对缓慢下跌，他表示要等待短时间内发生的大规模清算。文中 BTC 跌幅与时长是他当时举的例子，不能直接推广成触发公式。",
+      "source_url": null,
+      "evidence_url": "https://vida.ceda.is/posts/239",
+      "verification": "archive",
+      "evidence_note": "已读「投机之路」该条公开镜像；频道旧用户名现为占位。"
+    },
+    {
+      "id": "V09",
+      "date": "2022-09-01",
+      "platform": "知乎",
+      "topic": "公开表达本身带有利益",
+      "summary": "他把知乎账号视为展示能力、获得合作和提高交涉能见度的途径。这有助于判断他公开讲述成功与亏损时有哪些表达动机。",
+      "source_url": "https://zhuanlan.zhihu.com/p/560161882",
+      "evidence_url": "https://github.com/superpilot69/vida-open-archive/blob/8b39b16f5db7fd1a253f9337362f3dcb9b864025/archive/vida_articles_extract/extracted.md#L3053",
+      "verification": "archive",
+      "evidence_note": "按固定版本知乎合集的条目标头、创建日期及随后的回答正文核对。"
+    },
+    {
+      "id": "V10",
+      "date": "2023-11-08",
+      "platform": "知乎",
+      "topic": "按用途组织英文信息来源",
+      "summary": "在他的名单里，新闻、叙事、订单流、宏观交易者担任不同角色。这个名单记录他当时如何选择消息源；对其他账号战绩的评价是 Vida 自己的判断。",
+      "source_url": "https://zhuanlan.zhihu.com/p/665809598",
+      "evidence_url": "https://github.com/superpilot69/vida-open-archive/blob/8b39b16f5db7fd1a253f9337362f3dcb9b864025/archive/vida_articles_extract/extracted.md#L2979",
+      "verification": "archive",
+      "evidence_note": "按固定版本知乎合集的条目标头、创建日期及随后的回答正文核对。"
+    },
+    {
+      "id": "V11",
+      "date": "2024-06-08",
+      "platform": "知乎",
+      "topic": "低投入机会用行动验证",
+      "summary": "他问的是一个小规模套利构想能否尽快启动，假定主要损失是自己的时间。若项目需要大量资金或持续承担责任，这个假定须重新检验。",
+      "source_url": "https://www.zhihu.com/pin/1782892088356106240",
+      "evidence_url": "https://github.com/superpilot69/vida-open-archive/blob/8b39b16f5db7fd1a253f9337362f3dcb9b864025/archive/vida_articles_extract/extracted.md#L4474",
+      "verification": "archive",
+      "evidence_note": "按固定版本知乎合集的条目标头、创建日期及随后的回答正文核对。"
+    },
+    {
+      "id": "V12",
+      "date": "2024-08-19",
+      "platform": "知乎",
+      "topic": "平日跟踪叙事，等事件出现",
+      "summary": "他区分持续关注市场与每日下单，举当月急跌和 XRP 消息作例子。该帖是回顾；用它重建当时的信号需要另找事发前记录。",
+      "source_url": "https://www.zhihu.com/pin/1809006867113975808",
+      "evidence_url": "https://github.com/superpilot69/vida-open-archive/blob/8b39b16f5db7fd1a253f9337362f3dcb9b864025/archive/vida_articles_extract/extracted.md#L4459",
+      "verification": "archive",
+      "evidence_note": "按固定版本知乎合集的条目标头、创建日期及随后的回答正文核对。"
+    },
+    {
+      "id": "V13",
+      "date": "2024-11-16",
+      "platform": "知乎",
+      "topic": "看空、降低多头敞口与裸空",
+      "summary": "他认为预测上涨终点困难，许多投资者即使看空也会选择减持，承担裸空风险需要能识别催化因素。后来的实际做空经历可检验其边界。",
+      "source_url": "https://www.zhihu.com/answer/33151548357",
+      "evidence_url": "https://github.com/superpilot69/vida-open-archive/blob/8b39b16f5db7fd1a253f9337362f3dcb9b864025/archive/vida_articles_extract/extracted.md#L555",
+      "verification": "archive",
+      "evidence_note": "按固定版本知乎合集的条目标头、创建日期及随后的回答正文核对。"
+    },
+    {
+      "id": "V14",
+      "date": "2025-02-22",
+      "platform": "知乎",
+      "topic": "收益、托管敞口和提现能力",
+      "summary": "他回顾自己为获取费率收益而留资交易所，遇到安全事件时提现一度待审，随后在原文更新了到账情况。金额和过程来自其叙述，文中的平台判断属于当时估计。",
+      "source_url": "https://www.zhihu.com/answer/107236063362",
+      "evidence_url": "https://github.com/superpilot69/vida-open-archive/blob/8b39b16f5db7fd1a253f9337362f3dcb9b864025/archive/vida_articles_extract/extracted.md#L578",
+      "verification": "archive",
+      "evidence_note": "按固定版本知乎合集的条目标头、创建日期及随后的回答正文核对。"
+    },
+    {
+      "id": "V15",
+      "date": "2022-11-25",
+      "platform": "X",
+      "topic": "量化交易的权限成本",
+      "summary": "他描述自己的安排，包括把不同交易用途的 API 密钥分开，并限制开发者访问生产环境的时段与来源。这里反映他对执行基础设施的投入，不评定该设置今天的安全性。",
+      "source_url": "https://x.com/Vida_BWE/status/1596066521096531969",
+      "evidence_url": "https://threadreaderapp.com/thread/1596066521096531969.html",
+      "verification": "archive",
+      "evidence_note": "核对 Thread Reader 保存的 @Vida_BWE 英文串推正文，同编号回溯 X 原帖。日期按首帖 UTC。"
+    },
+    {
+      "id": "V16",
+      "date": "2023-09-04",
+      "platform": "X",
+      "topic": "一次强平如何成为新策略的研究线索",
+      "summary": "他回顾 BTC 空头在特斯拉消息后被强平，随后转向研究消息发布到市场反应之间的时间差。这是回忆中的因果解释，不代表今天仍有同样的时差。",
+      "source_url": "https://x.com/Vida_BWE/status/1698823616715276643",
+      "evidence_url": "https://threadreaderapp.com/thread/1698823616715276643.html",
+      "verification": "archive",
+      "evidence_note": "核对 Thread Reader 保存的 @Vida_BWE 英文串推正文，同编号回溯 X 原帖。日期按首帖 UTC。"
+    },
+    {
+      "id": "V17",
+      "date": "2023-12-22",
+      "platform": "X",
+      "topic": "平台上的浮盈能否取回",
+      "summary": "他讲述自己盈利后账户受限，并转引平台对风控的解释。此材料证明他公开讲过这段经历，资金损失、争议原因和责任归属未在此独立验证。",
+      "source_url": "https://x.com/Vida_BWE/status/1738243103138721844",
+      "evidence_url": "https://threadreaderapp.com/thread/1738243103138721844.html",
+      "verification": "archive",
+      "evidence_note": "核对 Thread Reader 保存的 @Vida_BWE 英文串推正文，同编号回溯 X 原帖。日期按首帖 UTC。"
+    },
+    {
+      "id": "V18",
+      "date": "2024-11-11",
+      "platform": "X",
+      "topic": "用多种观测交叉检查杠杆拥挤",
+      "summary": "他列出 meme 币资金费率、韩国市场山寨币交易量和 BTC 持仓成本等线索，并指出新套利参与者可能改变历史指标的含义。监测阈值属于当时设想。",
+      "source_url": "https://x.com/Vida_BWE/status/1856113287278277056",
+      "evidence_url": "https://threadreaderapp.com/thread/1856113287278277056.html",
+      "verification": "archive",
+      "evidence_note": "核对 Thread Reader 保存的 @Vida_BWE 英文串推正文，同编号回溯 X 原帖。日期按首帖 UTC。"
+    },
+    {
+      "id": "V19",
+      "date": "2026-06-02",
+      "platform": "Telegram",
+      "topic": "保留现金的代价也要入账",
+      "summary": "他写自己持有大量现金并错过半导体上涨，把错失行情视为追求稳定的代价。事后比较策略时，既要记录避免的下跌也要记录错过的上涨。",
+      "source_url": null,
+      "evidence_url": "https://vida.ceda.is/posts/238",
+      "verification": "archive",
+      "evidence_note": "已读「投机之路」该条公开镜像；频道旧用户名现为占位。"
+    },
+    {
+      "id": "V20",
+      "date": "2026-08-13",
+      "platform": "Telegram",
+      "topic": "长期持有宣言也会调整",
+      "summary": "他引用自己此前打算一直持有现货的说法，又解释为何用永续合约对冲部分 BTC 风险，仍保留其余敞口。对冲比例与对宏观叙事的预测都属于当时的个人决定。",
+      "source_url": null,
+      "evidence_url": "https://vida.ceda.is/posts/257",
+      "verification": "archive",
+      "evidence_note": "已读「投机之路」该条公开镜像；频道旧用户名现为占位。"
+    },
+    {
+      "id": "V21",
+      "date": "2026-09-28",
+      "platform": "Telegram",
+      "topic": "跨所资金占用与集中托管",
+      "summary": "他从自己的跨所资金安排谈起，回顾平台发生安全事件时对提现、币种暴露的担忧，并表示要提高自托管比例。只据此解释他的应对，事件损失和其仓位金额未经独立核实。",
+      "source_url": null,
+      "evidence_url": "https://vida.ceda.is/posts/259",
+      "verification": "archive",
+      "evidence_note": "已读「投机之路」该条公开镜像；频道旧用户名现为占位。",
+      "related": [
+        "V14",
+        "V17"
+      ]
+    }
+  ]
+}

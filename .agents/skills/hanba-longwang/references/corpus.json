@@ -1,0 +1,327 @@
+{
+  "person": "憨巴龙王",
+  "coverage": {
+    "account": "@dotyyds1234",
+    "checked_on": "2026-11-28",
+    "from": "2021-11-11",
+    "to": "2026-05-06",
+    "method": "按主题和反例选录。日期取材料留存的发表日。X 正文按 UTC 标记。留存发言仅证明作者曾这样表述，无法核实账户盈亏。",
+    "x_archive": {
+      "url": "https://github.com/zhulin025/dotyyds1234-skill/blob/cab8a24810e8b3f69dcd1c05b838e280dd89f9d5/憨巴龙王推特存档_dotyyds1234_202312_202605.md",
+      "commit": "cab8a24810e8b3f69dcd1c05b838e280dd89f9d5",
+      "first_post_utc": "2023-12-11",
+      "last_post_utc": "2026-05-09",
+      "headers": 813,
+      "matching_author_headers": 805,
+      "other_headers_excluded": 8,
+      "attribution": "每条 X 样本逐一核对标题署名与原帖链接中的同一账号。固定行号指向第三方存档。部分 X 原址只显示登录页或无法回读。"
+    },
+    "weibo_context": {
+      "archive_url": "https://xtradingtime.com/quotes/hanba/archive-2021-11/",
+      "bounds": "仅采用整理页中有日期且发言相邻的条目。原微博未能回读，合集中另有其他作者转载，本库排除。"
+    },
+    "spaces_context": {
+      "notes_url": "https://ytm.app/dotyyds1234-daidaibtc-0x0xfeng-1kbxx-talk-trading/",
+      "bounds": "仅采龙王署名段落。网页注明发文时间，其他嘉宾、整理者新增小标题和未核实的历史年份不用于还原本人原话。"
+    },
+    "upstream_skill": "https://github.com/zhulin025/dotyyds1234-skill/blob/cab8a24810e8b3f69dcd1c05b838e280dd89f9d5/憨巴龙王.skill",
+    "reuse": "上游已有社区写作的 .skill。本入口及摘要独立编写，X 帖子按该仓库的存档定位。"
+  },
+  "records": [
+    {
+      "id": "H01",
+      "date": "2024-07-04",
+      "platform": "X",
+      "topic": "锁仓期间的退出权",
+      "summary": "RATS 上涨时，锁仓让他无法卖出，自述头寸太大也没有套保，最终在价格跌回后才退出。判断价格方向和兑现收益有不同条件。",
+      "source_url": "https://x.com/dotyyds1234/status/1808709458081833119",
+      "evidence_url": "https://github.com/zhulin025/dotyyds1234-skill/blob/cab8a24810e8b3f69dcd1c05b838e280dd89f9d5/憨巴龙王推特存档_dotyyds1234_202312_202605.md#L8710-L8715",
+      "verification": "archive"
+    },
+    {
+      "id": "H02",
+      "date": "2025-02-12",
+      "platform": "X",
+      "topic": "负溢价的两条形成路径",
+      "summary": "他提醒读者，现货被买高或合约遭抛售都可能表现为负溢价。做空方要负担持续资金费，即使后来价格下跌，也可能先承受不住。",
+      "source_url": "https://x.com/dotyyds1234/status/1889502327658406314",
+      "evidence_url": "https://github.com/zhulin025/dotyyds1234-skill/blob/cab8a24810e8b3f69dcd1c05b838e280dd89f9d5/憨巴龙王推特存档_dotyyds1234_202312_202605.md#L5085-L5090",
+      "verification": "archive"
+    },
+    {
+      "id": "H03",
+      "date": "2025-06-11",
+      "platform": "X",
+      "topic": "训练消息驱动交易",
+      "summary": "他建议把过去的消息及反应写成案例，记录上涨或下跌的原因、准备承担的仓位、止损及卖出时机，并反复复盘。",
+      "source_url": "https://x.com/dotyyds1234/status/1932592853026550259",
+      "evidence_url": "https://github.com/zhulin025/dotyyds1234-skill/blob/cab8a24810e8b3f69dcd1c05b838e280dd89f9d5/憨巴龙王推特存档_dotyyds1234_202312_202605.md#L3863-L3870",
+      "verification": "archive"
+    },
+    {
+      "id": "H04",
+      "date": "2026-02-28",
+      "platform": "X",
+      "topic": "以机会容量复盘执行",
+      "summary": "他用当时可调动的资金和市场流动性来判断一次下注做得怎样。小套利可能已吃到可用容量，一次大额盈利也可能留下相当大的执行缺口。",
+      "source_url": "https://x.com/dotyyds1234/status/2027614912152047756",
+      "evidence_url": "https://github.com/zhulin025/dotyyds1234-skill/blob/cab8a24810e8b3f69dcd1c05b838e280dd89f9d5/憨巴龙王推特存档_dotyyds1234_202312_202605.md#L593-L602",
+      "verification": "archive"
+    },
+    {
+      "id": "H05",
+      "date": "2026-04-02",
+      "platform": "X",
+      "topic": "放弃已经自动化的套利",
+      "summary": "他回忆借入小币、用合约多头收负资金费的程序已写好，最终放弃运行。其反例是极端时现货远贵于合约，借币负债的增值可压过多次费率收益。",
+      "source_url": "https://x.com/dotyyds1234/status/2039607786515144872",
+      "evidence_url": "https://github.com/zhulin025/dotyyds1234-skill/blob/cab8a24810e8b3f69dcd1c05b838e280dd89f9d5/憨巴龙王推特存档_dotyyds1234_202312_202605.md#L350-L355",
+      "verification": "archive"
+    },
+    {
+      "id": "H06",
+      "date": "2023-12-27",
+      "platform": "X",
+      "topic": "打新的稀释与套保成本",
+      "summary": "他给 BAKE 与 1CAT 相关活动假设了参与率、可分份额和估值。按他的当时估计，潜在回报约 5%，对冲成本约 6%，显示热度和最终净收益可以背离。",
+      "source_url": "https://x.com/dotyyds1234/status/1739915002470093093",
+      "evidence_url": "https://github.com/zhulin025/dotyyds1234-skill/blob/cab8a24810e8b3f69dcd1c05b838e280dd89f9d5/憨巴龙王推特存档_dotyyds1234_202312_202605.md#L9596-L9611",
+      "verification": "archive"
+    },
+    {
+      "id": "H07",
+      "date": "2024-01-03",
+      "platform": "X",
+      "topic": "结算窗口的成交上限",
+      "summary": "他估计某次套利理论容量约四百万美元，但大部分基差集中在结算前后的几分钟，程序实际只完成约一百万美元。金额均为当时自估。",
+      "source_url": "https://x.com/dotyyds1234/status/1742378906441965903",
+      "evidence_url": "https://github.com/zhulin025/dotyyds1234-skill/blob/cab8a24810e8b3f69dcd1c05b838e280dd89f9d5/憨巴龙王推特存档_dotyyds1234_202312_202605.md#L9543-L9548",
+      "verification": "archive"
+    },
+    {
+      "id": "H08",
+      "date": "2024-04-04",
+      "platform": "X",
+      "topic": "上市与到期日错配",
+      "summary": "他指出先前的收益测算假设上市刚好落在 Pendle 到期日。提前、延迟、没有上市或发行时市场转弱，都足以让这套测算失效。",
+      "source_url": "https://x.com/dotyyds1234/status/1775707810686468121",
+      "evidence_url": "https://github.com/zhulin025/dotyyds1234-skill/blob/cab8a24810e8b3f69dcd1c05b838e280dd89f9d5/憨巴龙王推特存档_dotyyds1234_202312_202605.md#L9119-L9124",
+      "verification": "archive"
+    },
+    {
+      "id": "H09",
+      "date": "2024-04-10",
+      "platform": "X",
+      "topic": "空投的奖池与竞争程度",
+      "summary": "他用 Aevo、ZKF 等历史活动对比参与难度和奖池规模。即使机会容易操作，参与者迅速增多也可能摊薄每个人的分配。",
+      "source_url": "https://x.com/dotyyds1234/status/1777863625497256295",
+      "evidence_url": "https://github.com/zhulin025/dotyyds1234-skill/blob/cab8a24810e8b3f69dcd1c05b838e280dd89f9d5/憨巴龙王推特存档_dotyyds1234_202312_202605.md#L8983-L9000",
+      "verification": "archive"
+    },
+    {
+      "id": "H10",
+      "date": "2024-04-24",
+      "platform": "X",
+      "topic": "拆解 PT 的利差来源",
+      "summary": "他用抵押 USDe、借入 DAI 后买 PT 举例，分别写出当时的融资成本和收益假设。不同利率对应不同资产和现金流，不能只凭屏幕上最大的 APR 算利润。",
+      "source_url": "https://x.com/dotyyds1234/status/1783233358048428108",
+      "evidence_url": "https://github.com/zhulin025/dotyyds1234-skill/blob/cab8a24810e8b3f69dcd1c05b838e280dd89f9d5/憨巴龙王推特存档_dotyyds1234_202312_202605.md#L8950-L8955",
+      "verification": "archive"
+    },
+    {
+      "id": "H11",
+      "date": "2024-09-18",
+      "platform": "X",
+      "topic": "从 PT 盈利到 YT 亏损",
+      "summary": "他自述前一期买本金代币 PT 赚钱后，转买收益代币 YT，押注牛市会拉高资金费。ENA 套保成本上升后他撤掉了对冲，最后估计 YT 亏了近半。",
+      "source_url": "https://x.com/dotyyds1234/status/1836246038279049504",
+      "evidence_url": "https://github.com/zhulin025/dotyyds1234-skill/blob/cab8a24810e8b3f69dcd1c05b838e280dd89f9d5/憨巴龙王推特存档_dotyyds1234_202312_202605.md#L8504-L8509",
+      "verification": "archive"
+    },
+    {
+      "id": "H12",
+      "date": "2024-11-30",
+      "platform": "X",
+      "topic": "公开套利的逆向信号",
+      "summary": "他观察到，一个价差被广泛讨论之后仍继续扩大，可能是原先入场的人正在把仓位转给后来押注回归的人。这是一种解释，需要从成交和退出路径验证。",
+      "source_url": "https://x.com/dotyyds1234/status/1862917410623455531",
+      "evidence_url": "https://github.com/zhulin025/dotyyds1234-skill/blob/cab8a24810e8b3f69dcd1c05b838e280dd89f9d5/憨巴龙王推特存档_dotyyds1234_202312_202605.md#L7563-L7572",
+      "verification": "archive"
+    },
+    {
+      "id": "H13",
+      "date": "2024-12-14",
+      "platform": "X",
+      "topic": "现金流与原始本金",
+      "summary": "他描述将部分现金流拿去承担高风险，盈利再回到套利，亏损后等待下一笔收入。帖子同时提醒，这种做法依赖个人已有现金流和执行能力。",
+      "source_url": "https://x.com/dotyyds1234/status/1867983068897915333",
+      "evidence_url": "https://github.com/zhulin025/dotyyds1234-skill/blob/cab8a24810e8b3f69dcd1c05b838e280dd89f9d5/憨巴龙王推特存档_dotyyds1234_202312_202605.md#L7024-L7033",
+      "verification": "archive"
+    },
+    {
+      "id": "H14",
+      "date": "2025-07-12",
+      "platform": "X",
+      "topic": "新信息推翻盘前判断",
+      "summary": "调查 PUMP 两小时后，他发现先前漏看了境外需求，重新考虑盘前溢价的来源。同时保留了小池子开盘可能妨碍套保这一失败条件。",
+      "source_url": "https://x.com/dotyyds1234/status/1943980795775135891",
+      "evidence_url": "https://github.com/zhulin025/dotyyds1234-skill/blob/cab8a24810e8b3f69dcd1c05b838e280dd89f9d5/憨巴龙王推特存档_dotyyds1234_202312_202605.md#L3655-L3668",
+      "verification": "archive"
+    },
+    {
+      "id": "H15",
+      "date": "2025-10-14",
+      "platform": "X",
+      "topic": "分账户对冲与强平",
+      "summary": "他自述为了分开核算策略，把小币多仓和对冲空仓放在两个账户。下跌时其中一个账户被强平。总账上存在对冲，也不能让保证金自动跨账户抵扣。",
+      "source_url": "https://x.com/dotyyds1234/status/1978032779397935592",
+      "evidence_url": "https://github.com/zhulin025/dotyyds1234-skill/blob/cab8a24810e8b3f69dcd1c05b838e280dd89f9d5/憨巴龙王推特存档_dotyyds1234_202312_202605.md#L2795-L2800",
+      "verification": "archive"
+    },
+    {
+      "id": "H16",
+      "date": "2025-10-14",
+      "platform": "X",
+      "topic": "仓位观点的阶段变化",
+      "summary": "他回顾早期按币种规模限制单笔头寸和总敞口，同一天又表示愿在主观高胜率时下更重的注。两种说法记录了本人态度的变化，帖子未给出可验证的胜率。",
+      "source_url": "https://x.com/dotyyds1234/status/1978249173658128586",
+      "evidence_url": "https://github.com/zhulin025/dotyyds1234-skill/blob/cab8a24810e8b3f69dcd1c05b838e280dd89f9d5/憨巴龙王推特存档_dotyyds1234_202312_202605.md#L2742-L2751",
+      "verification": "archive"
+    },
+    {
+      "id": "H17",
+      "date": "2025-11-04",
+      "platform": "X",
+      "topic": "减仓本身也要支付基差",
+      "summary": "他以 JELLY 自述说明，已有现货利润时也可能遇到对冲仓被迫减量。在大幅溢价中退出套保，又交还了一部分收益。",
+      "source_url": "https://x.com/dotyyds1234/status/1985829978496516152",
+      "evidence_url": "https://github.com/zhulin025/dotyyds1234-skill/blob/cab8a24810e8b3f69dcd1c05b838e280dd89f9d5/憨巴龙王推特存档_dotyyds1234_202312_202605.md#L2214-L2221",
+      "verification": "archive"
+    },
+    {
+      "id": "H18",
+      "date": "2025-11-12",
+      "platform": "X",
+      "topic": "波动率与非线性仓位",
+      "summary": "他称早年用过修改版的海龟趋势策略，在低 ATR 时让头寸增长更快、高 ATR 时显著缩小。帖子只讲方向，缺少函数参数和完整回测。",
+      "source_url": "https://x.com/dotyyds1234/status/1988649429705080972",
+      "evidence_url": "https://github.com/zhulin025/dotyyds1234-skill/blob/cab8a24810e8b3f69dcd1c05b838e280dd89f9d5/憨巴龙王推特存档_dotyyds1234_202312_202605.md#L1704-L1713",
+      "verification": "archive"
+    },
+    {
+      "id": "H19",
+      "date": "2026-01-31",
+      "platform": "X",
+      "topic": "极端行情中的下单约束",
+      "summary": "他在事后回顾 IOTX 暴跌，称当时 API 可能不可用，手动下单又受单笔限量影响。该叙述可以用于分析执行瓶颈，不能据此确认交易所当时发生了全站故障。",
+      "source_url": "https://x.com/dotyyds1234/status/2017454136447668548",
+      "evidence_url": "https://github.com/zhulin025/dotyyds1234-skill/blob/cab8a24810e8b3f69dcd1c05b838e280dd89f9d5/憨巴龙王推特存档_dotyyds1234_202312_202605.md#L1110-L1121",
+      "verification": "archive"
+    },
+    {
+      "id": "H20",
+      "date": "2026-02-14",
+      "platform": "X",
+      "topic": "在小幅贴水时保留资金",
+      "summary": "他回忆早年季度合约偶尔出现更大折价，倾向在轻微贴水时等待。数字和频率对应他回顾的市场阶段，等待本身也可能错过回归。",
+      "source_url": "https://x.com/dotyyds1234/status/2022496706341085253",
+      "evidence_url": "https://github.com/zhulin025/dotyyds1234-skill/blob/cab8a24810e8b3f69dcd1c05b838e280dd89f9d5/憨巴龙王推特存档_dotyyds1234_202312_202605.md#L862-L873",
+      "verification": "archive"
+    },
+    {
+      "id": "H21",
+      "date": "2026-04-02",
+      "platform": "X",
+      "topic": "留存可重新部署的资金",
+      "summary": "他回顾 USDe 脱锚时，提出资金若预先锁在收益产品中，可能无法利用随后出现的折价。持有收益资产可能受损，现金被占用也会失去选择。",
+      "source_url": "https://x.com/dotyyds1234/status/2039606752774340929",
+      "evidence_url": "https://github.com/zhulin025/dotyyds1234-skill/blob/cab8a24810e8b3f69dcd1c05b838e280dd89f9d5/憨巴龙王推特存档_dotyyds1234_202312_202605.md#L333-L346",
+      "verification": "archive"
+    },
+    {
+      "id": "H22",
+      "date": "2026-04-09",
+      "platform": "X",
+      "topic": "换月引起的原油合约资金费",
+      "summary": "他用 CL 指数从前月逐步切到次月解释异常资金费，指出不能只凭费率就断定做空拥挤。需先拆开指数换月和实际多空需求。",
+      "source_url": "https://x.com/dotyyds1234/status/2042354398773592373",
+      "evidence_url": "https://github.com/zhulin025/dotyyds1234-skill/blob/cab8a24810e8b3f69dcd1c05b838e280dd89f9d5/憨巴龙王推特存档_dotyyds1234_202312_202605.md#L266-L275",
+      "verification": "archive"
+    },
+    {
+      "id": "H23",
+      "date": "2026-05-04",
+      "platform": "X",
+      "topic": "原油资金费应跨期核算",
+      "summary": "他比较 CL、BZ 在连续几个周末的资金费收付，提醒只看最近一次付费会漏掉此前的净收入。换月影响需要单独处理。",
+      "source_url": "https://x.com/dotyyds1234/status/2051263303272341661",
+      "evidence_url": "https://github.com/zhulin025/dotyyds1234-skill/blob/cab8a24810e8b3f69dcd1c05b838e280dd89f9d5/憨巴龙王推特存档_dotyyds1234_202312_202605.md#L92-L99",
+      "verification": "archive"
+    },
+    {
+      "id": "H24",
+      "date": "2026-05-06",
+      "platform": "X",
+      "topic": "稳定币尾部敞口与目标收益",
+      "summary": "他以 USD1 脱锚为例，质疑用大量资金换较低收益的做法，并用小比例资金承担更高风险作为算术对照。比较高收益方案时仍须独立查明损失情景。",
+      "source_url": "https://x.com/dotyyds1234/status/2051882961163952381",
+      "evidence_url": "https://github.com/zhulin025/dotyyds1234-skill/blob/cab8a24810e8b3f69dcd1c05b838e280dd89f9d5/憨巴龙王推特存档_dotyyds1234_202312_202605.md#L61-L75",
+      "verification": "archive"
+    },
+    {
+      "id": "H25",
+      "date": "2021-11-11",
+      "platform": "微博",
+      "topic": "交易规则变化对双方的影响",
+      "summary": "署名整理稿记载，交易所调整资金费上限后，他讨论了对仍在承担负溢价的套保方意味着什么。涉及当时规则变化的叙述由整理稿留存。",
+      "source_url": null,
+      "evidence_url": "https://xtradingtime.com/quotes/hanba/archive-2021-11/#:~:text=2021%2F11%2F11%2019%3A00",
+      "verification": "archive",
+      "locator": "整理页所列 2021/11/11 19:00 后的正文。微博原帖链接缺失。"
+    },
+    {
+      "id": "H26",
+      "date": "2022-02-12",
+      "platform": "微博",
+      "topic": "在预期转弱时优先考虑流动性",
+      "summary": "整理稿记载，他当时下调预期，偏好流动性充足的币，并警惕热点衰退后贸然做空小币。这是带条件的历史判断。",
+      "source_url": null,
+      "evidence_url": "https://xtradingtime.com/quotes/hanba/archive-2021-11/#:~:text=2022%2F02%2F12%2011%3A17",
+      "verification": "archive",
+      "locator": "整理页所列 2022/02/12 11:17 后的正文。微博原帖链接缺失。"
+    },
+    {
+      "id": "H27",
+      "date": "2023-01-12",
+      "platform": "微博",
+      "topic": "期权账户曲线隐藏的回撤",
+      "summary": "他在整理稿中补充说明，展示期权收益曲线的账户只占总资金很小一部分，早期曾发生深度回撤。终点收益和截图外观无法说明过程中所承担的风险。",
+      "source_url": null,
+      "evidence_url": "https://xtradingtime.com/quotes/hanba/archive-2021-11/#:~:text=2023%2F01%2F12%2017%3A03",
+      "verification": "archive",
+      "locator": "整理页所列 2023/01/12 17:03 后的正文。微博原帖链接缺失。"
+    },
+    {
+      "id": "H28",
+      "date": "2025-04-20",
+      "platform": "X Spaces",
+      "topic": "用事件序列代替大盘牛熊标签",
+      "summary": "多人对谈整理稿的龙王段落回顾了他如何用具体事件寻找阶段性机会，也观察新项目集中发售是否分走资金，作为缩小风险敞口的线索。",
+      "source_url": null,
+      "evidence_url": "https://ytm.app/dotyyds1234-daidaibtc-0x0xfeng-1kbxx-talk-trading/#:~:text=%E9%BE%99%E7%8E%8B%EF%BC%9A%E4%B8%8D%E5%88%A4%E6%96%AD%E5%8F%AA%E8%B7%9F%E9%9A%8F",
+      "verification": "show-notes",
+      "locator": "原文标示的发文日。《二、如何判断牛市还是熊市的》的龙王段。没有独立核对录音或录制日。"
+    },
+    {
+      "id": "H29",
+      "date": "2025-11-20",
+      "platform": "X",
+      "topic": "口头锁仓与可执行的限制",
+      "summary": "作者质疑部分项目方在二级买盘变薄时仍会履行自愿锁仓承诺，并认为交易所处罚与保证金会影响激励。材料只记录他的观察，未给出足以核实具体团队行为的交易明细。",
+      "source_url": "https://x.com/dotyyds1234/status/1991552606578315330",
+      "evidence_url": "https://github.com/zhulin025/dotyyds1234-skill/blob/cab8a24810e8b3f69dcd1c05b838e280dd89f9d5/憨巴龙王推特存档_dotyyds1234_202312_202605.md#L1549-L1558",
+      "verification": "archive",
+      "locator": "本机 Antigravity 找到该帖；在固定版归档中复核原帖号、署名、UTC 日期和正文。"
+    }
+  ]
+}
