@@ -61,6 +61,8 @@ def load_catalog(skill):
         raise ValueError(f"{skill} 缺少归档源")
     seen = set()
     for row in catalog["records"]:
+        if "archive" in row and not https_url(catalog["sources"][row["archive"]]):
+            raise ValueError(f"{skill} 缺少分来源归档地址")
         link = row["source_url"]
         if not https_url(link) or link in seen or row["line"] < 1:
             raise ValueError(f"{skill} 归档定位无效或重复：{link}")
@@ -100,7 +102,8 @@ def main():
                 searchable = f"{entry['date']} {label} {entry['source_url']}".casefold()
                 if all(term in searchable for term in terms):
                     print(f"{person}  {entry['date'] or '日期待核'}  {label}\n  {entry['source_url']}")
-                    print(f"  {catalog['source']}#L{entry['line']}")
+                    archive = catalog.get("sources", {}).get(entry.get("archive"), catalog["source"])
+                    print(f"  {archive}#L{entry['line']}")
                     found = True
             continue
         for row in records:

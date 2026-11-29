@@ -1,0 +1,264 @@
+{
+  "person": "熬鹰资本（allincrypto，@thankUcrypto）",
+  "coverage": {
+    "checked_on": "2026-11-29",
+    "archive": "https://github.com/suoha888/Trader-Archives/tree/8c9a19aa9e86333c0647ec37471aca2592c7554a/thankucrypto",
+    "method": "4422 条定位不是 4422 个已核案例。X 的日期沿用归档，微博约日期不作精确事件时间；专访是回顾，直播以回放时码为准。A21 是固定归档之外的补查。收益、仓位、退出原因属于发言者自述，未取得可审计账本。"
+  },
+  "records": [
+    {
+      "id": "A01",
+      "date": "2022-09-23",
+      "platform": "微博／第三方历史整理",
+      "topic": "美元走强，山寨补跌要等 BTC 破位",
+      "summary": "他在美股开盘前列出条件：美元指数续强、政策活动可能放大波动；若 BTC 跌破他标出的价位，再看此前有独立题材的强势币是否补跌。这是预测，不是成交。",
+      "source_url": null,
+      "evidence_url": "https://github.com/suoha888/Trader-Archives/blob/8c9a19aa9e86333c0647ec37471aca2592c7554a/thankucrypto/data/thankucrypto_weibo.json#L62",
+      "verification": "archive",
+      "locator": "wb_20220923_0007；只找到整理稿，非微博单帖原址。"
+    },
+    {
+      "id": "A02",
+      "date": "2023-09-07",
+      "platform": "微博／第三方历史整理",
+      "topic": "小仓高倍归零与提现不是同一笔账",
+      "summary": "他描述自己反复拿小仓冒险，有时整仓归零，这一次则选择提走资金休息。只晒盈利交割单无法还原这一串试错的净收益。",
+      "source_url": null,
+      "evidence_url": "https://github.com/suoha888/Trader-Archives/blob/8c9a19aa9e86333c0647ec37471aca2592c7554a/thankucrypto/data/thankucrypto_weibo.json#L3377",
+      "verification": "archive",
+      "locator": "wb_20230907_0310；只找到整理稿，非微博单帖原址。"
+    },
+    {
+      "id": "A03",
+      "date": "2024-01-13",
+      "platform": "微博／第三方历史整理",
+      "topic": "3AC 回忆：多 BTC、空山寨也会逼近爆仓",
+      "summary": "他回忆一次试做比特币市占率上升：在同一时段开 BTC 多头与若干山寨空头，组合却险些被平掉。不是只要有多有空就对冲好了；两腿规模与走势都得对照。",
+      "source_url": null,
+      "evidence_url": "https://github.com/suoha888/Trader-Archives/blob/8c9a19aa9e86333c0647ec37471aca2592c7554a/thankucrypto/data/thankucrypto_weibo.json#L6957",
+      "verification": "archive",
+      "locator": "wb_20240113_0652；只找到整理稿，非微博单帖原址。"
+    },
+    {
+      "id": "A04",
+      "date": "2025-02-17",
+      "platform": "X／固定版本归档",
+      "topic": "交易所股权消息：标题与受益方可能相反",
+      "summary": "他用主权机构入股交易所作假设：第一笔卖盘可能交易标题，后续资金才交易利益关系。他给出的观察是低周期的量、位置和形态，不是听到传闻就接跌。",
+      "source_url": "https://x.com/thankUcrypto/status/1891429804261679346",
+      "evidence_url": "https://github.com/suoha888/Trader-Archives/blob/8c9a19aa9e86333c0647ec37471aca2592c7554a/thankucrypto/data/thankucrypto_tweets.json#L30005",
+      "verification": "archive",
+      "locator": "按固定 JSON 中本帖 id 找 text；分类、评分与 shortNote 均不是作者发言。"
+    },
+    {
+      "id": "A05",
+      "date": "2025-03-11",
+      "platform": "X／固定版本归档",
+      "topic": "BCH、WLD、PEPE：用代表标的跟主题",
+      "summary": "回顾小资金阶段，他区分连续押对高杠杆与顺热点吃几段涨幅，称自己选择后者。观察 BSV/BCH、AI 与 meme 三条线，但没有在同一主题里平均买入所有币。",
+      "source_url": "https://x.com/thankUcrypto/status/1899301797225025701",
+      "evidence_url": "https://github.com/suoha888/Trader-Archives/blob/8c9a19aa9e86333c0647ec37471aca2592c7554a/thankucrypto/data/thankucrypto_tweets.json#L3",
+      "verification": "archive",
+      "locator": "按固定 JSON 中本帖 id 找 text；分类、评分与 shortNote 均不是作者发言。"
+    },
+    {
+      "id": "A06",
+      "date": "2025-05-21",
+      "platform": "X／固定版本归档",
+      "topic": "同一周均线，现货和永续未必同价",
+      "summary": "他解释自己会把现货与合约分屏观察，两边的溢价足以让同周期均线价不同。一边插针成交并不保证另一边也能成交；分别挂单也有两张同时成交的敞口。",
+      "source_url": "https://x.com/thankUcrypto/status/1925142365888741742",
+      "evidence_url": "https://github.com/suoha888/Trader-Archives/blob/8c9a19aa9e86333c0647ec37471aca2592c7554a/thankucrypto/data/thankucrypto_tweets.json#L42382",
+      "verification": "archive",
+      "locator": "按固定 JSON 中本帖 id 找 text；分类、评分与 shortNote 均不是作者发言。"
+    },
+    {
+      "id": "A07",
+      "date": "2025-06-12",
+      "platform": "X／固定版本归档",
+      "topic": "动用生活钱会扭曲止盈止损",
+      "summary": "他将自己的小资金经历与一种行为差异相连：如果输掉本金会影响生活，就可能在浮亏时失去判断、刚有浮盈就急于走。资金来源先于图形信号。",
+      "source_url": "https://x.com/thankUcrypto/status/1933295253899100609",
+      "evidence_url": "https://github.com/suoha888/Trader-Archives/blob/8c9a19aa9e86333c0647ec37471aca2592c7554a/thankucrypto/data/thankucrypto_tweets.json#L48372",
+      "verification": "archive",
+      "locator": "按固定 JSON 中本帖 id 找 text；分类、评分与 shortNote 均不是作者发言。"
+    },
+    {
+      "id": "A08",
+      "date": "2025-06-15",
+      "platform": "X／固定版本归档",
+      "topic": "面板倍数、实际敞口和身家分母",
+      "summary": "他解释个人交易时区分设置的倍数、实际使用程度、账户在总资产中的占比；描述不同品种使用的敞口不同。例子不能外推成普适的安全倍数。",
+      "source_url": "https://x.com/thankUcrypto/status/1934100671227457855",
+      "evidence_url": "https://github.com/suoha888/Trader-Archives/blob/8c9a19aa9e86333c0647ec37471aca2592c7554a/thankucrypto/data/thankucrypto_tweets.json#L3314",
+      "verification": "archive",
+      "locator": "按固定 JSON 中本帖 id 找 text；分类、评分与 shortNote 均不是作者发言。"
+    },
+    {
+      "id": "A09",
+      "date": "2025-06-24",
+      "platform": "公开访谈／整理稿",
+      "topic": "河马补涨 vs 冷门滞涨：谁带来下一笔买盘",
+      "summary": "六月访谈中，他把 MOODENG 多单归于 ETH 急涨后踏空资金寻找出口，强调当时已有热度、成交和换手；又回忆在涨势反复、预期上币催化迟迟不来时转为空头。都是事后解释，并非当时订单的时间戳。",
+      "source_url": "https://x.com/mia_okx/article/1937440133642613066",
+      "evidence_url": "https://github.com/suoha888/Trader-Archives/blob/8c9a19aa9e86333c0647ec37471aca2592c7554a/thankucrypto/docs/interviews/01_okx_interview_20250624.md#L69",
+      "verification": "archive",
+      "locator": "固定文本对应小节；日期为访谈整理稿标示日期。"
+    },
+    {
+      "id": "A10",
+      "date": "2025-06-24",
+      "platform": "X／固定版本归档",
+      "topic": "带单规模本身会改变小币盘口",
+      "summary": "他说明为什么不再公开点名某些山寨：自己能进不等于跟单人都能出，对手还可能利用突然涌入的购买量。带单历史业绩不能代替对后来者成交价格的核验。",
+      "source_url": "https://x.com/thankUcrypto/status/1937415336166588739",
+      "evidence_url": "https://github.com/suoha888/Trader-Archives/blob/8c9a19aa9e86333c0647ec37471aca2592c7554a/thankucrypto/data/thankucrypto_tweets.json#L15794",
+      "verification": "archive",
+      "locator": "按固定 JSON 中本帖 id 找 text；分类、评分与 shortNote 均不是作者发言。"
+    },
+    {
+      "id": "A11",
+      "date": "2025-07-18",
+      "platform": "公开访谈／整理稿",
+      "topic": "止损设在叙事对应的结构破坏处",
+      "summary": "七月电台问答里，他以压力位、均线和一根大阳线的起涨位举例：关键位置失守时原判断可能反转。不是所有交易用一个固定百分比，更不是价格跌了就换更长周期解释。",
+      "source_url": "https://www.odaily.news/zh-CN/post/5205244",
+      "evidence_url": "https://github.com/suoha888/Trader-Archives/blob/8c9a19aa9e86333c0647ec37471aca2592c7554a/thankucrypto/docs/interviews/02_binance_radio_20250718.md#L408",
+      "verification": "archive",
+      "locator": "固定文本对应小节；日期为访谈整理稿标示日期。"
+    },
+    {
+      "id": "A12",
+      "date": "2025-10-13",
+      "platform": "公开访谈／整理稿",
+      "topic": "ETH 空单回撤：领单净值不等于新跟单者体验",
+      "summary": "十月复采回顾 ETH 逆势空单的回撤。他解释即便早期参加者仍盈利，在高净值阶段加入者也可能实亏，并称当时因此关闭带单改开实盘。不能据此推断他此后永不带单。",
+      "source_url": "https://x.com/mia_okx/article/1977680604188803327",
+      "evidence_url": "https://github.com/suoha888/Trader-Archives/blob/8c9a19aa9e86333c0647ec37471aca2592c7554a/thankucrypto/docs/interviews/03_okx_revisit_20251013.md#L49",
+      "verification": "archive",
+      "locator": "固定文本对应小节；日期为访谈整理稿标示日期。"
+    },
+    {
+      "id": "A13",
+      "date": "2025-10-16",
+      "platform": "X／固定版本归档",
+      "topic": "熊市的识别信号也可能是波动消失",
+      "summary": "他用 2022 年 ETH 举例：熊市不是持续单边下跌，也可能反复反弹回到起点，最终波幅收缩。单靠提高杠杆不能制造可交易的趋势。",
+      "source_url": "https://x.com/thankUcrypto/status/1978900201772585320",
+      "evidence_url": "https://github.com/suoha888/Trader-Archives/blob/8c9a19aa9e86333c0647ec37471aca2592c7554a/thankucrypto/data/thankucrypto_tweets.json#L9918",
+      "verification": "archive",
+      "locator": "按固定 JSON 中本帖 id 找 text；分类、评分与 shortNote 均不是作者发言。"
+    },
+    {
+      "id": "A14",
+      "date": "2025-12-07",
+      "platform": "X／固定版本归档",
+      "topic": "持有期由催化寿命决定",
+      "summary": "他以 SLERF 跨所流动性、DOGE 言论事件和 BTC 贸易消息为例，回顾几笔持有很短的交易。共同点是交易理由消失即兑现，而非固定时间止盈或每天频繁开单。",
+      "source_url": "https://x.com/thankUcrypto/status/1997594452794483016",
+      "evidence_url": "https://github.com/suoha888/Trader-Archives/blob/8c9a19aa9e86333c0647ec37471aca2592c7554a/thankucrypto/data/thankucrypto_tweets.json#L25977",
+      "verification": "archive",
+      "locator": "按固定 JSON 中本帖 id 找 text；分类、评分与 shortNote 均不是作者发言。"
+    },
+    {
+      "id": "A15",
+      "date": "2026-04-10",
+      "platform": "X／固定版本归档",
+      "topic": "拥挤空单：账户比不等于必然逼空",
+      "summary": "面对很低的多空比，他当时预判空头可能先被挤出。这是一条方向性预测；帖子没有证明主力意图、成交金额分布，也没有证明事后一定按预判运行。",
+      "source_url": "https://x.com/thankUcrypto/status/2042692263017615802",
+      "evidence_url": "https://github.com/suoha888/Trader-Archives/blob/8c9a19aa9e86333c0647ec37471aca2592c7554a/thankucrypto/data/thankucrypto_tweets.json#L22216",
+      "verification": "archive",
+      "locator": "按固定 JSON 中本帖 id 找 text；分类、评分与 shortNote 均不是作者发言。"
+    },
+    {
+      "id": "A16",
+      "date": "2026-05-06",
+      "platform": "X／固定版本归档",
+      "topic": "五月挑战：样本峰值与可带走资金",
+      "summary": "他在 ETH 亏损后暂停当日直播，回顾挑战资金已从峰值回落，考虑缩回起始规模并出金。帖子记录的是当时的打算，不是提现到账凭证。",
+      "source_url": "https://x.com/thankUcrypto/status/2052044662706434228",
+      "evidence_url": "https://github.com/suoha888/Trader-Archives/blob/8c9a19aa9e86333c0647ec37471aca2592c7554a/thankucrypto/data/thankucrypto_tweets.json#L2875",
+      "verification": "archive",
+      "locator": "按固定 JSON 中本帖 id 找 text；分类、评分与 shortNote 均不是作者发言。"
+    },
+    {
+      "id": "A17",
+      "date": "2026-08-02",
+      "platform": "X／固定版本归档",
+      "topic": "震荡中多空都说得通，不借权威下注",
+      "summary": "他认为区间里往往能同时找到看多和看空的理由；决定由承担损失的人做，历史上一段强趋势的盈利不能证明每一笔预测都对。",
+      "source_url": "https://x.com/thankUcrypto/status/2083903687810834822",
+      "evidence_url": "https://github.com/suoha888/Trader-Archives/blob/8c9a19aa9e86333c0647ec37471aca2592c7554a/thankucrypto/data/thankucrypto_tweets.json#L13890",
+      "verification": "archive",
+      "locator": "按固定 JSON 中本帖 id 找 text；分类、评分与 shortNote 均不是作者发言。"
+    },
+    {
+      "id": "A18",
+      "date": "2026-09-01",
+      "platform": "币安直播／字幕节选",
+      "topic": "HYPE 与 ASTER：带单买盘可能遇到反向流动性",
+      "summary": "九月一场币安直播的转写中，他回顾别人的操作带动跟单抛售，以及自己在 ASTER 买入时反而遇到卖盘。用于对照六月停止公开喊小币的理由；转写非逐字音频核验。",
+      "source_url": "https://www.binance.com/zh-CN/square/audio/replay?id=45211332980490",
+      "evidence_url": "https://github.com/suoha888/Trader-Archives/blob/8c9a19aa9e86333c0647ec37471aca2592c7554a/thankucrypto/docs/lives/2026-09-01_45211332980490.md#L48",
+      "verification": "archive",
+      "locator": "2026-09-01 回放，自 00:06:50 起；同期 X 和编者行情解说不算口播。"
+    },
+    {
+      "id": "A19",
+      "date": "2026-11-10",
+      "platform": "X／固定版本归档",
+      "topic": "NVDA 与存储股：比较押注，不只看日跌幅",
+      "summary": "在 AI 相关资产间，他当时更看重英伟达相对过去一年的价格位置，并拿美光此前起涨位置作比较。相对回撤是当时的选择理由，不是证明低估，也不说明后来买卖结果。",
+      "source_url": "https://x.com/thankUcrypto/status/2120094867930087807",
+      "evidence_url": "https://github.com/suoha888/Trader-Archives/blob/8c9a19aa9e86333c0647ec37471aca2592c7554a/thankucrypto/data/thankucrypto_tweets.json#L31125",
+      "verification": "archive",
+      "locator": "按固定 JSON 中本帖 id 找 text；分类、评分与 shortNote 均不是作者发言。"
+    },
+    {
+      "id": "A20",
+      "date": "2025-05-15",
+      "platform": "X／固定版本归档",
+      "topic": "出金后以小资金保留参与权",
+      "summary": "他把可赚钱的少数窗口与持续在场分开，称大行情后可退出资金再小规模参与。赢过一轮不意味着随后可一直承受相同名义敞口。",
+      "source_url": "https://x.com/thankUcrypto/status/1923025349534941360",
+      "evidence_url": "https://github.com/suoha888/Trader-Archives/blob/8c9a19aa9e86333c0647ec37471aca2592c7554a/thankucrypto/data/thankucrypto_tweets.json#L46828",
+      "verification": "archive",
+      "locator": "按固定 JSON 中本帖 id 找 text；分类、评分与 shortNote 均不是作者发言。"
+    },
+    {
+      "id": "A21",
+      "date": "2026-11-28",
+      "platform": "X／可定位转载",
+      "topic": "WLFI：空头看对方向却未按预期兑现",
+      "summary": "他称机器人分时开空，自己没有主动平仓，标的继续下跌而账面盈利反而减少。可确认他当日如此报告，不能据帖认定是保证金强平还是 ADL、做市商是否撤离或最终获赔金额。",
+      "source_url": "https://x.com/thankUcrypto/status/2126559858669555839",
+      "evidence_url": "https://xzhishu.com/tweets/a6bd3963-c90e-4f36-991a-91a028ea8e15",
+      "verification": "embedded",
+      "locator": "核对页面署名、原帖号、发布时间和正文；没有逐笔结算回单。"
+    },
+    {
+      "id": "A22",
+      "date": "2026-08-23",
+      "platform": "X／固定版本归档",
+      "topic": "美光：同一涨价链交易第二次，冲击可能递减",
+      "summary": "他回顾看到英伟达涨价消息后追查上游存储成本，联系此前苹果涨价的行情，推测相似事件再来一遍时反应会减弱。他还区分了曾想到的多苹果空存储组合与实际只开存储空头。对照美股 A19：换日期和价格，立场也会变。",
+      "source_url": "https://x.com/thankUcrypto/status/2091636018252542178",
+      "evidence_url": "https://github.com/suoha888/Trader-Archives/blob/8c9a19aa9e86333c0647ec37471aca2592c7554a/thankucrypto/data/thankucrypto_tweets.json#L35065",
+      "verification": "archive",
+      "locator": "查该帖 text；涨价原因及交易是其叙述，不是公司公告或成交证实。",
+      "related": ["A19"]
+    },
+    {
+      "id": "A23",
+      "date": "2026-04-20",
+      "platform": "币安直播／回放转写",
+      "topic": "RAVE：充值、实际卖出与恐慌反弹是三层判断",
+      "summary": "他在直播先提别人标记的钱包向交易所转币，再说有人据订单簿估计卖得差不多了，最后才提出若抛售完成、流通盘继续缩小，可能出现情绪反弹。链上转入不是卖出回单，后两层也不是已经成交的交易。",
+      "source_url": "https://www.binance.com/zh-CN/square/audio/replay?id=39297624435369",
+      "evidence_url": "https://github.com/suoha888/Trader-Archives/blob/8c9a19aa9e86333c0647ec37471aca2592c7554a/thankucrypto/docs/lives/2026-04-20_39297624435369.md#L65",
+      "verification": "archive",
+      "locator": "核读转写 00:07:40 与 00:09:47；非独立链上核验，未从同期推文补写口播。"
+    }
+  ]
+}
