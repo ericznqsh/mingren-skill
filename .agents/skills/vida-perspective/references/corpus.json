@@ -298,6 +298,165 @@
       "related": [
         "V21"
       ]
+    },
+    {
+      "id": "V25",
+      "date": "2022-10-16",
+      "platform": "知乎想法",
+      "topic": "一条新闻是否还有买盘接力",
+      "summary": "他先问事件有没有改变基本面或流动性，再看消息传播速度、还有谁会买、知情者是否已提前交易。距首发不足一分钟只是他当时举的筛选条件之一，不是看到快讯就买的规则。",
+      "source_url": "https://www.zhihu.com/pin/1565103430380527616",
+      "evidence_url": "https://github.com/suoha888/Trader-Archives/blob/7cd8a6c4d2caccb07d07d67d5203bb87a532deb5/vida_bwe/data/vida_bwe_tweets.json#L28",
+      "verification": "archive",
+      "evidence_note": "核读固定提交 vida_bwe/data/vida_bwe_tweets.json 的 id=zh-224，日期按归档；依据 text 与原址字段，不使用编者 shortNote、评分或行情注记。",
+      "related": [
+        "V12"
+      ]
+    },
+    {
+      "id": "V26",
+      "date": "2022-11-06",
+      "platform": "X",
+      "topic": "新闻回测先分清主帖与回复",
+      "summary": "有人用马斯克的一条回复举例，他指出回复和独立发帖被机器人监控的程度不同，建议换同类型的原帖做回测。原帖没有给出回测收益，不能据此认定信号有效。",
+      "source_url": "https://x.com/Vida_BWE/status/1589126531636670464",
+      "evidence_url": "https://github.com/suoha888/Trader-Archives/blob/7cd8a6c4d2caccb07d07d67d5203bb87a532deb5/vida_bwe/data/vida_bwe_tweets.json#L1205",
+      "verification": "archive",
+      "evidence_note": "核读固定提交 vida_bwe/data/vida_bwe_tweets.json 的 id=1589126531636670464，日期按归档；依据 text 与原址字段，不使用编者 shortNote、评分或行情注记。",
+      "related": [
+        "V16"
+      ]
+    },
+    {
+      "id": "V27",
+      "date": "2023-01-13",
+      "platform": "X",
+      "topic": "叙事交易亏损后检查持仓能力",
+      "summary": "他自述尝试叙事交易又亏了约 2,000 美元；问题不只是看错方向，而是自己拿不住投机仓位，也难以忍受超过 2% 的仓位亏损，因此打算把精力转回程序交易。这个数字是个人容忍度，不是通用止损线。",
+      "source_url": "https://x.com/Vida_BWE/status/1613767002627375105",
+      "evidence_url": "https://github.com/suoha888/Trader-Archives/blob/7cd8a6c4d2caccb07d07d67d5203bb87a532deb5/vida_bwe/data/vida_bwe_tweets.json#L1432",
+      "verification": "archive",
+      "evidence_note": "核读固定提交 vida_bwe/data/vida_bwe_tweets.json 的 id=1613767002627375105，日期按归档；依据 text 与原址字段，不使用编者 shortNote、评分或行情注记。"
+    },
+    {
+      "id": "V28",
+      "date": "2024-08-07",
+      "platform": "X",
+      "topic": "主标的卖早后用关联标的表达观点",
+      "summary": "他自述在 XRP 新闻交易中卖得过早，随后买入 XLM，理由是上一次相关判决后两者曾联动。这里有可核对的换仓理由，却没有本次 XLM 的退出价或盈亏；历史联动并不保证重演。",
+      "source_url": "https://x.com/Vida_BWE/status/1821279463822516549",
+      "evidence_url": "https://github.com/suoha888/Trader-Archives/blob/7cd8a6c4d2caccb07d07d67d5203bb87a532deb5/vida_bwe/data/vida_bwe_tweets.json#L1888",
+      "verification": "archive",
+      "evidence_note": "核读固定提交 vida_bwe/data/vida_bwe_tweets.json 的 id=1821279463822516549，日期按归档；依据 text 与原址字段，不使用编者 shortNote、评分或行情注记。"
+    },
+    {
+      "id": "V29",
+      "date": "2025-03-02",
+      "platform": "X",
+      "topic": "当报价优势消失，手动第二段不是等价替代",
+      "summary": "他自述机器人出问题，首段只做了很小仓位，之后手动补了一些并退出。即使自报盈利接近 40 万美元，他仍对执行不满意：没有自动化带来的先手价格，他不愿重仓追第二段。收益为本人自述。",
+      "source_url": "https://x.com/Vida_BWE/status/1896258947251839375",
+      "evidence_url": "https://github.com/suoha888/Trader-Archives/blob/7cd8a6c4d2caccb07d07d67d5203bb87a532deb5/vida_bwe/data/vida_bwe_tweets.json#L1661",
+      "verification": "archive",
+      "evidence_note": "核读固定提交 vida_bwe/data/vida_bwe_tweets.json 的 id=1896258947251839375，日期按归档；依据 text 与原址字段，不使用编者 shortNote、评分或行情注记。",
+      "related": [
+        "V16"
+      ]
+    },
+    {
+      "id": "V30",
+      "date": "2025-06-19",
+      "platform": "X",
+      "topic": "路由和冲击估算不一致，实际买进小池",
+      "summary": "他把一次执行事故归因于两套报价：本地 Jupiter 路由选池，另一套接口估算价格冲击，结果实际进入小池。他随后表示打算降低 DEX 交易占比。诊断和调整意向来自本人，未据此推断金额或是否落实。",
+      "source_url": "https://x.com/Vida_BWE/status/1935543780624806059",
+      "evidence_url": "https://github.com/suoha888/Trader-Archives/blob/7cd8a6c4d2caccb07d07d67d5203bb87a532deb5/vida_bwe/data/vida_bwe_tweets.json#L4762",
+      "verification": "archive",
+      "evidence_note": "核读固定提交 vida_bwe/data/vida_bwe_tweets.json 的 id=1935543780624806059，日期按归档；依据 text 与原址字段，不使用编者 shortNote、评分或行情注记。"
+    },
+    {
+      "id": "V31",
+      "date": "2025-08-24",
+      "platform": "X",
+      "topic": "自有资金如何比较收益与最大回撤",
+      "summary": "他用两组假设情景说明偏好：管理自己的大额资金时，相比增长 50% 但中途最大回撤 20%，他更喜欢增长 30% 且没有回撤。这是评估取舍的例子，不是他的实盘曲线，也不是对套利无回撤的承诺。",
+      "source_url": "https://x.com/Vida_BWE/status/1959562437700808964",
+      "evidence_url": "https://github.com/suoha888/Trader-Archives/blob/7cd8a6c4d2caccb07d07d67d5203bb87a532deb5/vida_bwe/data/vida_bwe_tweets.json#L2116",
+      "verification": "archive",
+      "evidence_note": "核读固定提交 vida_bwe/data/vida_bwe_tweets.json 的 id=1959562437700808964，日期按归档；依据 text 与原址字段，不使用编者 shortNote、评分或行情注记。",
+      "related": [
+        "V19"
+      ]
+    },
+    {
+      "id": "V32",
+      "date": "2026-01-30",
+      "platform": "X",
+      "topic": "宏观前提被证伪后，不能等亏损金额提醒退出",
+      "summary": "他自报一笔手动交易最终亏损 10 万 U；复盘重点不是下次猜对方向，而是宏观条件改变时就该退出，并为下一笔预设动态趋势提醒、触发时执行。这是事后拟定的改进，不能当作事前已执行的纪律。",
+      "source_url": "https://x.com/Vida_BWE/status/2017171924661534787",
+      "evidence_url": "https://github.com/suoha888/Trader-Archives/blob/7cd8a6c4d2caccb07d07d67d5203bb87a532deb5/vida_bwe/data/vida_bwe_tweets.json#L18734",
+      "verification": "archive",
+      "evidence_note": "核读固定提交 vida_bwe/data/vida_bwe_tweets.json 的 id=2017171924661534787，日期按归档；依据 text 与原址字段，不使用编者 shortNote、评分或行情注记。",
+      "related": [
+        "V06"
+      ]
+    },
+    {
+      "id": "V33",
+      "date": "2025-07-03",
+      "platform": "Telegram",
+      "topic": "资产创新高，换成本币还剩多少收益",
+      "summary": "他用美股指数创新高与美元年内走弱作对照，指出以欧元或日元衡量的结果可能和美元报价很不一样。这里可复用的问题是先写明收益的计价货币；并不是说所有本币投资者都取得相同回报。",
+      "source_url": null,
+      "evidence_url": "https://github.com/suoha888/Trader-Archives/blob/7cd8a6c4d2caccb07d07d67d5203bb87a532deb5/vida_bwe/data/vida_bwe_tg_channel.json#L5800",
+      "verification": "archive",
+      "evidence_note": "核读「投机之路」专档 tg-46 的日期和 text，与混合精选中同 ID 正文一致，只计一次。归档未提供可确认的原帖 URL，不补造地址。"
+    },
+    {
+      "id": "V34",
+      "date": "2023-01-20",
+      "platform": "知乎",
+      "topic": "按决策期限写不同的强制退出条件",
+      "summary": "在一篇回答里，他先区分短线交易、长期投资和经营项目，再为每类决定预设退出标准：例如价格或保证金条件、连续财报恶化、项目在规定期限仍然亏损。重点是事前定义什么结果算错，而不是把文中的均线或金额抄成统一参数。",
+      "source_url": "https://www.zhihu.com/answer/2853037120",
+      "evidence_url": "https://github.com/suoha888/Trader-Archives/blob/7cd8a6c4d2caccb07d07d67d5203bb87a532deb5/vida_bwe/data/vida_bwe_articles_full.json#L555",
+      "verification": "archive",
+      "evidence_note": "核对长文专档 art-25 的 url、date、署名说明和 markdown 正文；阈值是作者所举示例，不是实盘成交记录。",
+      "related": [
+        "V05",
+        "V32"
+      ]
+    },
+    {
+      "id": "V35",
+      "date": "2024-09-15",
+      "platform": "知乎想法",
+      "topic": "第一门生意同时检验固定成本和合伙人的分工",
+      "summary": "他把借钱投入重资产和只出钱不管事列为两类不同的失败原因。除了设想一单不卖要付多少，还要问创始人亲自承担哪项工作、伙伴为什么愿意长期分成；这比只问项目毛利更接近他的筛选方法。",
+      "source_url": "https://www.zhihu.com/pin/1818660471491919872",
+      "evidence_url": "https://github.com/suoha888/Trader-Archives/blob/7cd8a6c4d2caccb07d07d67d5203bb87a532deb5/vida_bwe/data/vida_bwe_tweets.json#L17982",
+      "verification": "archive",
+      "evidence_note": "核读 zh-121 的知乎原址与 text 三条分项；是作者对创业失败的观察，不是统计研究。",
+      "related": [
+        "V01",
+        "V11"
+      ]
+    },
+    {
+      "id": "V36",
+      "date": "2026-05-09",
+      "platform": "X",
+      "topic": "抢新闻速度之前，人工快讯先过信源一关",
+      "summary": "他称自己反复要求编辑，人工发新闻时先确认来源可靠，宁愿放弃容易引起争议的标题。结合他在交易中强调首发速度的说法，应区分两件事：用已核实消息争取时间，与抢先发布一条尚未核实的说法。后者不是他在此处认可的做法。",
+      "source_url": "https://x.com/Vida_BWE/status/2053028650606579990",
+      "evidence_url": "https://github.com/suoha888/Trader-Archives/blob/7cd8a6c4d2caccb07d07d67d5203bb87a532deb5/vida_bwe/data/vida_bwe_tweets.json#L18257",
+      "verification": "archive",
+      "evidence_note": "核读 2053028650606579990 正文末段，是本人描述编辑要求，不证明每条已发新闻都经过同样核验。与新闻交易的联系为归纳。",
+      "related": [
+        "V25",
+        "V29"
+      ]
     }
   ]
 }
