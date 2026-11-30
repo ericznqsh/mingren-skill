@@ -262,6 +262,42 @@
         "V14",
         "V17"
       ]
+    },
+    {
+      "id": "V22",
+      "date": "2026-11-23",
+      "platform": "Telegram",
+      "topic": "拉长低位硬件股持有期并预设退出信号",
+      "summary": "他回顾 2025 年 4 月过早卖出的教训，表示这次买入的硬件股计划持有数月至一两年，不再急于离场。他把当前 Agent 阶段类比为加密市场 2021 年 5 月 19 日的回调，并预先设定等市场再次普遍喊出“永远缺硬件、硬件无周期”时才考虑卖出。该跨市场类比与持有期判断均属当时个人预设。",
+      "source_url": null,
+      "evidence_url": "https://github.com/suoha888/Trader-Archives/blob/7cd8a6c4d2caccb07d07d67d5203bb87a532deb5/vida_bwe/data/vida_bwe_tg_channel.json#L373",
+      "verification": "archive",
+      "evidence_note": "核对固定版本存档中「投机之路」条目 tg-278 的发表时间与正文；归档内编者分类与评分不作本人原话。"
+    },
+    {
+      "id": "V23",
+      "date": "2026-11-28",
+      "platform": "Telegram",
+      "topic": "分散配置合约小币的壳价值逻辑与利益披露",
+      "summary": "继 11 月 25 日自述用 2% 资金分散买入 10 个币安合约小币并计划换现货后，他于 28 日披露该篮子为总资产约 2.5% 的全流通 meme 币。他把下限逻辑归因于主力交易所不易下架的合约“上市壳价值”及上轮牛市心智锚点，预设下轮估值比值回到 2025 年牛市 1/3 至 1/2 或情绪过热时退出，并明确披露自己已持仓及潜在抬轿利益冲突。仓位占比与退出阈值均为本人自述与预设。",
+      "source_url": null,
+      "evidence_url": "https://github.com/suoha888/Trader-Archives/blob/7cd8a6c4d2caccb07d07d67d5203bb87a532deb5/vida_bwe/data/vida_bwe_tg_channel.json#L274",
+      "verification": "archive",
+      "evidence_note": "核对固定版本存档中「投机之路」tg-280（2026-11-28）与建仓前帖 tg-279（2026-11-25，同文件 #L325）的日期及正文；编者分类与评分不作本人原话，持仓占比属自述。"
+    },
+    {
+      "id": "V24",
+      "date": "2026-11-28",
+      "platform": "X",
+      "topic": "USD1 周末脱锚中的先卖后买、回滚风险评估与自述盈利",
+      "summary": "在 WLFI 暴跌且自己仓位触发 ADL 后，他先在「投机之路」称以约 0.997 负溢价卖出一大半 USD1，并判断问题在 WLFI 币价而非 USD1 本身、周末流动性薄容易引发恐慌踩踏至 0.9x；随后他在 X 贴出在 Gate 低价买入 USD1，并补充评估“交易所是否会回滚脱锚成交”的对手方风险，认为缺乏先例；最终他在 X 自述已从 Gate 提现到账并统计本次交易盈利约 50 万 USDT（盈亏、仓位与提现结果均属本人自述，未经独立审计）。",
+      "source_url": "https://x.com/Vida_BWE/status/2126601540333089209",
+      "evidence_url": "https://github.com/suoha888/Trader-Archives/blob/7cd8a6c4d2caccb07d07d67d5203bb87a532deb5/vida_bwe/data/vida_bwe_tweets.json#L5420",
+      "verification": "archive",
+      "evidence_note": "核对固定版本存档中 @Vida_BWE 推文 2126601540333089209、同日早些时候评估 Gate 回滚风险的同步帖 2126582870072279325（同文件 #L6288）及「投机之路」tg-282（vida_bwe_tg_channel.json#L208）的日期与正文；存档 K 线注记不作本人原话。",
+      "related": [
+        "V21"
+      ]
     }
   ]
 }
